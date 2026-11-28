@@ -1,6 +1,6 @@
 # NASA FIRE storytelling package validation
 
-**Status: PASS** — 53 checks passed and 3 publication-dependent checks were skipped.
+**Status: PASS** — 61 checks passed and 0 publication-dependent checks were skipped.
 
 ## Scientific validation
 
@@ -14,17 +14,18 @@
 
 - Dashboard contains seven working chapter anchors, a verified three-satellite timeline, local KaTeX, one primary figure per case, an interactive M0–M8 selector, and no missing local links.
 - Headless Chromium rendered 25 KaTeX equation nodes with no `katex-error` elements.
-- PowerPoint contains exactly six slides; every shape is inside the 16:9 canvas; chapter links and the separate robustness link are present.
+- PowerPoint contains exactly six slides; every shape is inside the 16:9 canvas; each slide has the requested verified public dashboard hyperlink and no QR code.
 - Six refreshed high-resolution PNG previews and the contact sheet were visually inspected for hierarchy, clipping, density, and table readability.
 - The mandatory six-page landscape PDF was assembled from those current previews, rasterized again, and visually inspected page by page.
 - The GitHub Pages bundle passed a local confidentiality scan and link audit; raw datasets, credentials, frozen source code, and controlled pixel traces are excluded.
-- The proposed public URL currently returns HTTP 404. Publication, external hyperlinks, and QR codes remain correctly deferred pending explicit approval and live verification.
+- The public dashboard and robustness archive return HTTP 200 at `https://shifur.github.io/fire-detection-dashboard/` and passed unauthenticated Chromium checks on desktop and mobile layouts.
+- All six PowerPoint slides contain visible public hyperlink objects; the six PDF pages contain matching URI annotations. No QR codes are present.
 
 ## Checks
 
 | Check | Status | Detail |
 |---|---|---|
-| dashboard_exists | PASS | 62,952 bytes |
+| dashboard_exists | PASS | 63,018 bytes |
 | public_facing_title | PASS |  |
 | seven_chapters | PASS | chapter-1 through chapter-7; former standalone synthesis chapter removed |
 | forward_looking_opening | PASS |  |
@@ -59,8 +60,9 @@
 | presentation_backup | PASS | 19d323390c214d125ab72ded4907f0680eeae72ef4c5ce7fc319fd25929ce105 |
 | exactly_six_slides | PASS | 6 |
 | ppt_shapes_inside_canvas | PASS | [] |
-| ppt_chapter_links | PASS | [] |
-| ppt_secondary_links | PASS | {'slide3': ['../dashboard/index.html#chapter-3', '../dashboard/index.html#chapter-4'], 'slide6': ['../dashboard/index.html#chapter-7', '../../nasa_fire_storytelling_dashboard_20261124/index.html#uncertainty', '../dashboard/index.html#chapter-7']} |
+| ppt_public_dashboard_links | PASS | {'missing': [], 'links_by_slide': [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']]} |
+| ppt_no_relative_or_internal_links | PASS | [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']] |
+| ppt_no_qr_codes | PASS | [] |
 | ppt_counts_and_methods | PASS |  |
 | ppt_case_dates | PASS |  |
 | ppt_t300_timeline | PASS |  |
@@ -68,24 +70,28 @@
 | ppt_forward_research | PASS |  |
 | ppt_equation_images | PASS | posterior and entropy rendered as embedded images |
 | six_slide_visual_preview | PASS | ['slide_01.png', 'slide_02.png', 'slide_03.png', 'slide_04.png', 'slide_05.png', 'slide_06.png'] |
-| presentation_pdf_exists | PASS | 1,022,831 bytes |
+| presentation_pdf_exists | PASS | 1,024,906 bytes |
 | pdf_six_landscape_pages | PASS | {'pages': 6, 'landscape': True} |
 | pdf_matches_latest_powerpoint_previews | PASS | PPTX, six PNG previews, and PDF hashes agree with pdf_build_manifest.json |
 | pdf_visual_inspection | PASS | PDF pages rasterized at 120 dpi and inspected as a six-page contact sheet; order, orientation, and readability passed |
+| pdf_public_link_annotations | PASS | {'expected': [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']], 'actual': [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']]} |
+| pdf_no_qr_codes | PASS | The PDF is generated from the six QR-free slide previews; only URI annotations are added |
 | github_pages_package_exists | PASS | {'site': 'triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard', 'zip': 'triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard-deployment.zip'} |
-| github_pages_privacy_and_link_audit | PASS | {'files_audited': 99, 'sensitive_findings': [], 'missing_local_links': []} |
+| github_pages_privacy_and_link_audit | PASS | {'files_audited': 100, 'sensitive_findings': [], 'missing_local_links': []} |
 | github_pages_title | PASS |  |
+| github_pages_publication_state | PASS | {'authorized': True, 'verified': True} |
 | github_pages_zip_integrity | PASS | {'bad_member': None, 'missing_required': []} |
 | github_pages_http_smoke | PASS | Local HTTP checks returned 200 for the home page, robustness archive, KaTeX runtime, PPTX, PDF, and contact sheet |
-| public_url_verified | SKIP | Proposed URL returned HTTP 404 on 2026-11-27; publication approval and deployment are still required |
-| public_links_and_qr_in_slides | SKIP | Correctly deferred: no unverified public URL or QR code was added to the editable slides |
-| public_links_in_pdf | SKIP | Correctly deferred: public PDF hyperlinks will be added only after the deployed URL is externally verified |
+| public_browser_validation | PASS | {'title': True, 'sevenChapters': True, 'sevenNavigationAnchors': True, 'nineMethodButtons': True, 'methodInteraction': True, 'expandableInteraction': True, 'equationsRendered': True, 'figuresLoaded': True, 'scientificTablesPresent': True, 'noInternalPaths': True, 'desktopNoHorizontalOverflow': True, 'mobileNoHorizontalOverflow': True, 'mobileFiguresLoaded': True} |
+| public_url_verified | PASS | Unauthenticated HTTP 200 and browser validation passed: https://shifur.github.io/fire-detection-dashboard/ |
+| public_robustness_url_verified | PASS | Unauthenticated HTTP 200: https://shifur.github.io/fire-detection-dashboard/robustness/ |
+| public_repository_verified | PASS | Public repository: https://github.com/shifur/fire-detection-dashboard |
 
 ## Artifact hashes
 
-- Dashboard: `80efb121b4bcafed6116a94ad81fd39973ff85ceee6ef22c050f1ef965dd8000`
-- PowerPoint: `e5f73a8c9185c0e3796ad74650ca38f0467fd26ef7ed4c2b20f3601f101bae2f`
-- Six-page PDF: `effb2f363837122c13b2f749073f5d9f4ce1473b54b8932a1bd1181a3c9385b6`
-- Contact sheet: `2cd80cd74d96efc6e9f72c582fa5f9edec45d93aada501b82cf3c7e46776539c`
+- Dashboard: `1b2bc076301b7a5529eaf53908d28c6f97ff02c203c86f402f91659536f07e4e`
+- PowerPoint: `1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135`
+- Six-page PDF: `72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396`
+- Contact sheet: `e2a877598a5b1eb233e226e1417f46f6570770108a53caf996ecd46e37029a12`
 - Pre-stakeholder-revision dashboard backup: `aa62d1c57b616c0943286d5028e2154130407a8cbbed50bb65423372f6cdc1a5`
 - Pre-stakeholder-revision PowerPoint backup: `19d323390c214d125ab72ded4907f0680eeae72ef4c5ce7fc319fd25929ce105`

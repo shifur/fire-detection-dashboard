@@ -6,7 +6,7 @@ Publication status: **explicitly authorized by the project owner.**
 
 Proposed URL: `https://shifur.github.io/fire-detection-dashboard/`
 
-Deployment is authorized; live public verification is still pending.
+The public dashboard was externally verified at the proposed URL.
 
 The bundle contains the storytelling dashboard, local KaTeX runtime and fonts,
 curated case figures, the separate robustness archive, the editable six-slide

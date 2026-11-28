@@ -1,0 +1,199 @@
+{
+  "checkedAt": "2026-11-28T03:32:59.076Z",
+  "url": "https://shifur.github.io/fire-detection-dashboard/",
+  "unauthenticated": true,
+  "status": "PASS",
+  "checks": {
+    "title": true,
+    "sevenChapters": true,
+    "sevenNavigationAnchors": true,
+    "nineMethodButtons": true,
+    "methodInteraction": true,
+    "expandableInteraction": true,
+    "equationsRendered": true,
+    "figuresLoaded": true,
+    "scientificTablesPresent": true,
+    "noInternalPaths": true,
+    "desktopNoHorizontalOverflow": true,
+    "mobileNoHorizontalOverflow": true,
+    "mobileFiguresLoaded": true
+  },
+  "desktop": {
+    "title": "Fire Detection Dashboard",
+    "chapters": [
+      "chapter-1",
+      "chapter-2",
+      "chapter-3",
+      "chapter-4",
+      "chapter-5",
+      "chapter-6",
+      "chapter-7"
+    ],
+    "navAnchors": [
+      "#chapter-1",
+      "#chapter-2",
+      "#chapter-3",
+      "#chapter-4",
+      "#chapter-5",
+      "#chapter-6",
+      "#chapter-7"
+    ],
+    "methodButtons": 9,
+    "activeMethod": "M8",
+    "methodDetailContainsM8": true,
+    "detailsCount": 5,
+    "firstDetailsExpanded": true,
+    "katexNodes": 25,
+    "katexErrors": 0,
+    "images": [
+      {
+        "src": "https://shifur.github.io/fire-detection-dashboard/assets/figures/tagagawik_reference_and_native_footprints.png",
+        "complete": true,
+        "naturalWidth": 1920
+      },
+      {
+        "src": "https://shifur.github.io/fire-detection-dashboard/assets/figures/tobatokh_common_support_reference.png",
+        "complete": true,
+        "naturalWidth": 2400
+      }
+    ],
+    "tables": 8,
+    "internalPathText": false,
+    "horizontalOverflow": false,
+    "clientWidth": 1425,
+    "documentWidth": 1425,
+    "overflowElements": [
+      {
+        "tag": "TABLE",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "CAPTION",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "THEAD",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TR",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TH",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TBODY",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TR",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TD",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TR",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "TD",
+        "className": "",
+        "right": 1632
+      },
+      {
+        "tag": "path",
+        "className": {},
+        "right": 7906
+      },
+      {
+        "tag": "TABLE",
+        "className": "",
+        "right": 1468
+      }
+    ]
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "clientWidth": 390,
+    "documentWidth": 390,
+    "horizontalOverflow": false,
+    "navScrollable": true,
+    "figuresVisible": true,
+    "overflowElements": [
+      {
+        "tag": "A",
+        "className": "",
+        "right": 463
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "right": 590
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "right": 707
+      },
+      {
+        "tag": "A",
+        "className": "",
+        "right": 790
+      },
+      {
+        "tag": "DIV",
+        "className": "flow-step",
+        "right": 467
+      },
+      {
+        "tag": "STRONG",
+        "className": "",
+        "right": 452
+      },
+      {
+        "tag": "SMALL",
+        "className": "",
+        "right": 449
+      },
+      {
+        "tag": "DIV",
+        "className": "flow-step",
+        "right": 620
+      },
+      {
+        "tag": "STRONG",
+        "className": "",
+        "right": 605
+      },
+      {
+        "tag": "SMALL",
+        "className": "",
+        "right": 602
+      },
+      {
+        "tag": "DIV",
+        "className": "flow-step",
+        "right": 773
+      },
+      {
+        "tag": "STRONG",
+        "className": "",
+        "right": 758
+      }
+    ]
+  }
+}

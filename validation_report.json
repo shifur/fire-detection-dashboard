@@ -1,18 +1,14 @@
 {
   "generated": "2026-11-27",
   "status": "PASS",
-  "passed": 53,
-  "total": 56,
-  "non_blocking_limitations": [
-    "Proposed URL returned HTTP 404 on 2026-11-27; publication approval and deployment are still required",
-    "Correctly deferred: no unverified public URL or QR code was added to the editable slides",
-    "Correctly deferred: public PDF hyperlinks will be added only after the deployed URL is externally verified"
-  ],
+  "passed": 61,
+  "total": 61,
+  "non_blocking_limitations": [],
   "checks": [
     {
       "name": "dashboard_exists",
       "status": "PASS",
-      "detail": "62,952 bytes"
+      "detail": "63,018 bytes"
     },
     {
       "name": "public_facing_title",
@@ -213,24 +209,62 @@
       "detail": []
     },
     {
-      "name": "ppt_chapter_links",
-      "status": "PASS",
-      "detail": []
-    },
-    {
-      "name": "ppt_secondary_links",
+      "name": "ppt_public_dashboard_links",
       "status": "PASS",
       "detail": {
-        "slide3": [
-          "../dashboard/index.html#chapter-3",
-          "../dashboard/index.html#chapter-4"
-        ],
-        "slide6": [
-          "../dashboard/index.html#chapter-7",
-          "../../nasa_fire_storytelling_dashboard_20261124/index.html#uncertainty",
-          "../dashboard/index.html#chapter-7"
+        "missing": [],
+        "links_by_slide": [
+          [
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-2"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-3"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-5"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-6"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/",
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ]
         ]
       }
+    },
+    {
+      "name": "ppt_no_relative_or_internal_links",
+      "status": "PASS",
+      "detail": [
+        [
+          "https://shifur.github.io/fire-detection-dashboard/"
+        ],
+        [
+          "https://shifur.github.io/fire-detection-dashboard/#chapter-2"
+        ],
+        [
+          "https://shifur.github.io/fire-detection-dashboard/#chapter-3"
+        ],
+        [
+          "https://shifur.github.io/fire-detection-dashboard/#chapter-5"
+        ],
+        [
+          "https://shifur.github.io/fire-detection-dashboard/#chapter-6"
+        ],
+        [
+          "https://shifur.github.io/fire-detection-dashboard/",
+          "https://shifur.github.io/fire-detection-dashboard/"
+        ]
+      ]
+    },
+    {
+      "name": "ppt_no_qr_codes",
+      "status": "PASS",
+      "detail": []
     },
     {
       "name": "ppt_counts_and_methods",
@@ -277,7 +311,7 @@
     {
       "name": "presentation_pdf_exists",
       "status": "PASS",
-      "detail": "1,022,831 bytes"
+      "detail": "1,024,906 bytes"
     },
     {
       "name": "pdf_six_landscape_pages",
@@ -298,6 +332,59 @@
       "detail": "PDF pages rasterized at 120 dpi and inspected as a six-page contact sheet; order, orientation, and readability passed"
     },
     {
+      "name": "pdf_public_link_annotations",
+      "status": "PASS",
+      "detail": {
+        "expected": [
+          [
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-2"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-3"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-5"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-6"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/",
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ]
+        ],
+        "actual": [
+          [
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-2"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-3"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-5"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/#chapter-6"
+          ],
+          [
+            "https://shifur.github.io/fire-detection-dashboard/",
+            "https://shifur.github.io/fire-detection-dashboard/"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "pdf_no_qr_codes",
+      "status": "PASS",
+      "detail": "The PDF is generated from the six QR-free slide previews; only URI annotations are added"
+    },
+    {
       "name": "github_pages_package_exists",
       "status": "PASS",
       "detail": {
@@ -309,7 +396,7 @@
       "name": "github_pages_privacy_and_link_audit",
       "status": "PASS",
       "detail": {
-        "files_audited": 99,
+        "files_audited": 100,
         "sensitive_findings": [],
         "missing_local_links": []
       }
@@ -318,6 +405,14 @@
       "name": "github_pages_title",
       "status": "PASS",
       "detail": ""
+    },
+    {
+      "name": "github_pages_publication_state",
+      "status": "PASS",
+      "detail": {
+        "authorized": true,
+        "verified": true
+      }
     },
     {
       "name": "github_pages_zip_integrity",
@@ -333,19 +428,38 @@
       "detail": "Local HTTP checks returned 200 for the home page, robustness archive, KaTeX runtime, PPTX, PDF, and contact sheet"
     },
     {
+      "name": "public_browser_validation",
+      "status": "PASS",
+      "detail": {
+        "title": true,
+        "sevenChapters": true,
+        "sevenNavigationAnchors": true,
+        "nineMethodButtons": true,
+        "methodInteraction": true,
+        "expandableInteraction": true,
+        "equationsRendered": true,
+        "figuresLoaded": true,
+        "scientificTablesPresent": true,
+        "noInternalPaths": true,
+        "desktopNoHorizontalOverflow": true,
+        "mobileNoHorizontalOverflow": true,
+        "mobileFiguresLoaded": true
+      }
+    },
+    {
       "name": "public_url_verified",
-      "status": "SKIP",
-      "detail": "Proposed URL returned HTTP 404 on 2026-11-27; publication approval and deployment are still required"
+      "status": "PASS",
+      "detail": "Unauthenticated HTTP 200 and browser validation passed: https://shifur.github.io/fire-detection-dashboard/"
     },
     {
-      "name": "public_links_and_qr_in_slides",
-      "status": "SKIP",
-      "detail": "Correctly deferred: no unverified public URL or QR code was added to the editable slides"
+      "name": "public_robustness_url_verified",
+      "status": "PASS",
+      "detail": "Unauthenticated HTTP 200: https://shifur.github.io/fire-detection-dashboard/robustness/"
     },
     {
-      "name": "public_links_in_pdf",
-      "status": "SKIP",
-      "detail": "Correctly deferred: public PDF hyperlinks will be added only after the deployed URL is externally verified"
+      "name": "public_repository_verified",
+      "status": "PASS",
+      "detail": "Public repository: https://github.com/shifur/fire-detection-dashboard"
     }
   ],
   "artifacts": {
@@ -354,9 +468,9 @@
     "presentation_pdf": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/Fire_Detection_Research_Presentation_6_Slides.pdf",
     "contact_sheet": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/preview/contact_sheet.png",
     "github_pages_package": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard",
-    "dashboard_sha256": "80efb121b4bcafed6116a94ad81fd39973ff85ceee6ef22c050f1ef965dd8000",
-    "presentation_sha256": "e5f73a8c9185c0e3796ad74650ca38f0467fd26ef7ed4c2b20f3601f101bae2f",
-    "presentation_pdf_sha256": "effb2f363837122c13b2f749073f5d9f4ce1473b54b8932a1bd1181a3c9385b6",
-    "contact_sheet_sha256": "2cd80cd74d96efc6e9f72c582fa5f9edec45d93aada501b82cf3c7e46776539c"
+    "dashboard_sha256": "1b2bc076301b7a5529eaf53908d28c6f97ff02c203c86f402f91659536f07e4e",
+    "presentation_sha256": "1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135",
+    "presentation_pdf_sha256": "72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396",
+    "contact_sheet_sha256": "e2a877598a5b1eb233e226e1417f46f6570770108a53caf996ecd46e37029a12"
   }
 }

@@ -1,7 +1,7 @@
 {
-  "built_utc": "2026-11-28T02:20:13.260122+00:00",
+  "built_utc": "2026-11-28T03:17:40.656677+00:00",
   "source_powerpoint": "NASA_FIRE_external_meeting_current_footprint_6slides.pptx",
-  "source_powerpoint_sha256": "e5f73a8c9185c0e3796ad74650ca38f0467fd26ef7ed4c2b20f3601f101bae2f",
+  "source_powerpoint_sha256": "1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135",
   "page_count": 6,
   "page_orientation": "landscape",
   "page_source_pixels": {
@@ -14,46 +14,154 @@
       "file": "preview/slide_01.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "bd3ab227e4e509796b76132142032f36fce75d95970e263a856936be3f61d200"
+      "sha256": "e39a0039151d6a7de04d5c6c26c41754f6324fc448f87c089d3a25c7eca9be5f"
     },
     {
       "slide": 2,
       "file": "preview/slide_02.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "c6a2b7881dbc921edf9eb2e3a65e8411f727cfac14fa0c96bd1d8975757c8b04"
+      "sha256": "e74e12de8df32bb9fcbc835439ef504ba64b82447e558d860742baa4c133f4dc"
     },
     {
       "slide": 3,
       "file": "preview/slide_03.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "fef39d3c80de6983fc717fc98e4ac5d10f21842c2a5c31ed4d7f60c044379dd4"
+      "sha256": "3e38fc19a2e3fdec8d8feddc98f69ea938b2d4bdd409d04d8a148c601696277e"
     },
     {
       "slide": 4,
       "file": "preview/slide_04.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "827ef1e4c35978b30c47acc84c4cde10cbc66ce1cf41acddd0103f4b3f5d9b01"
+      "sha256": "615f053ef07408a4caed4e4f225ae352a67e0e4201389489f419e7d76f99f906"
     },
     {
       "slide": 5,
       "file": "preview/slide_05.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "e0ed5e21ed68fa4ac18b93e19f804ebbd7ec2111edf147f76ddd77f4b8a6b9f8"
+      "sha256": "f5bb51cad3bf45c177494d332d4103768458f3e545d5e8d6fe94df1c54adc160"
     },
     {
       "slide": 6,
       "file": "preview/slide_06.png",
       "width_px": 1599,
       "height_px": 900,
-      "sha256": "bb40a3cd4274962482cb6ec188f01f2d78ad3c720b84044dd9b2dea6ed0d8699"
+      "sha256": "54a68be501840a8bf24bd0111b5fba752c38da5bdbb2b1139f64d748f474ccd6"
     }
   ],
   "output_pdf": "Fire_Detection_Research_Presentation_6_Slides.pdf",
-  "output_pdf_sha256": "effb2f363837122c13b2f749073f5d9f4ce1473b54b8932a1bd1181a3c9385b6",
-  "public_hyperlinks_embedded": false,
-  "public_hyperlinks_note": "No public link is embedded until the proposed GitHub Pages URL is published with approval and independently verified."
+  "output_pdf_sha256": "72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396",
+  "public_hyperlinks_embedded": true,
+  "public_hyperlinks_note": "Verified public dashboard links are embedded on all six pages.",
+  "hyperlinks_per_page": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "hyperlinks": [
+    {
+      "slide": 1,
+      "visible_text": "Explore the Interactive Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/",
+      "rectangle_points": [
+        457.645,
+        406.08,
+        731.081,
+        421.056
+      ]
+    },
+    {
+      "slide": 2,
+      "visible_text": "View Detailed Results in the Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/#chapter-2",
+      "rectangle_points": [
+        474.915,
+        406.08,
+        731.081,
+        421.056
+      ]
+    },
+    {
+      "slide": 3,
+      "visible_text": "View Detailed Results in the Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/#chapter-3",
+      "rectangle_points": [
+        474.915,
+        406.08,
+        731.081,
+        421.056
+      ]
+    },
+    {
+      "slide": 4,
+      "visible_text": "View Detailed Results in the Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/#chapter-5",
+      "rectangle_points": [
+        474.915,
+        406.08,
+        731.081,
+        421.056
+      ]
+    },
+    {
+      "slide": 5,
+      "visible_text": "View Detailed Results in the Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/#chapter-6",
+      "rectangle_points": [
+        474.915,
+        406.08,
+        731.081,
+        421.056
+      ]
+    },
+    {
+      "slide": 6,
+      "visible_text": "Explore the Complete Fire Detection Dashboard",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/",
+      "rectangle_points": [
+        41.447,
+        382.464,
+        375.327,
+        398.016
+      ]
+    },
+    {
+      "slide": 6,
+      "visible_text": "https://shifur.github.io/fire-detection-dashboard/",
+      "uri": "https://shifur.github.io/fire-detection-dashboard/",
+      "rectangle_points": [
+        41.447,
+        398.016,
+        375.327,
+        410.688
+      ]
+    }
+  ],
+  "serialized_pdf_uris": [
+    [
+      "https://shifur.github.io/fire-detection-dashboard/"
+    ],
+    [
+      "https://shifur.github.io/fire-detection-dashboard/#chapter-2"
+    ],
+    [
+      "https://shifur.github.io/fire-detection-dashboard/#chapter-3"
+    ],
+    [
+      "https://shifur.github.io/fire-detection-dashboard/#chapter-5"
+    ],
+    [
+      "https://shifur.github.io/fire-detection-dashboard/#chapter-6"
+    ],
+    [
+      "https://shifur.github.io/fire-detection-dashboard/",
+      "https://shifur.github.io/fire-detection-dashboard/"
+    ]
+  ]
 }
