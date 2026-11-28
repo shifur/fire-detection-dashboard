@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-28T03:01:46.803090+00:00",
+  "created_utc": "2026-11-28T03:13:12.973133+00:00",
   "website_title": "Fire Detection Dashboard",
   "publication_authorized": true,
   "public_url_verified": false,
@@ -388,8 +388,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 62808,
-      "sha256": "2632648c4bec3ba262435e9be2368aac19954c63dd951d85cf429d622d496b1b"
+      "bytes": 62874,
+      "sha256": "8085cd8cc73eae72ccf7964e1cc2229720f84aa33a643cf0b6d24b76c42c31cc"
     },
     {
       "path": "robustness/figures/confusion_matrices.png",
