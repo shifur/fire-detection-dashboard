@@ -1,0 +1,362 @@
+{
+  "generated": "2026-11-27",
+  "status": "PASS",
+  "passed": 53,
+  "total": 56,
+  "non_blocking_limitations": [
+    "Proposed URL returned HTTP 404 on 2026-11-27; publication approval and deployment are still required",
+    "Correctly deferred: no unverified public URL or QR code was added to the editable slides",
+    "Correctly deferred: public PDF hyperlinks will be added only after the deployed URL is externally verified"
+  ],
+  "checks": [
+    {
+      "name": "dashboard_exists",
+      "status": "PASS",
+      "detail": "62,952 bytes"
+    },
+    {
+      "name": "public_facing_title",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "seven_chapters",
+      "status": "PASS",
+      "detail": "chapter-1 through chapter-7; former standalone synthesis chapter removed"
+    },
+    {
+      "name": "forward_looking_opening",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "discovery_counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "streams_not_funnel",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "landsat_not_fusion_input",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "m0_m8_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "local_katex",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "katex_runtime_render",
+      "status": "PASS",
+      "detail": "Headless Chromium DOM audit: 25 KaTeX nodes and zero katex-error nodes"
+    },
+    {
+      "name": "bayesian_equations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "excluded_old_mapping_narrative",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "robustness_separate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tag_timing",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tob_timing",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "strict_t300_timeline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "case_location_dates",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tob_denominators_separate",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "operational_disclaimer_removed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "one_primary_figure_per_case",
+      "status": "PASS",
+      "detail": {
+        "Tagagawik": 1,
+        "Tobatokh": 1
+      }
+    },
+    {
+      "name": "dataset_expansion_message",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "entropy_average_wording",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "local_dashboard_links",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "current_metric_rows",
+      "status": "PASS",
+      "detail": "22 fixed rows"
+    },
+    {
+      "name": "tag_counts_all_methods",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tob_fixed_positive_group",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tob_fixed_restrictive_group",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tob_coverage_n15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "metrics_recalculated",
+      "status": "PASS",
+      "detail": {
+        "Tagagawik": [
+          0.1737704918032787,
+          1.0,
+          0.0,
+          0.29608938547486036,
+          0.1737704918032787
+        ],
+        "Tobatokh_positive": [
+          0.9285714285714286,
+          1.0,
+          0.0,
+          0.9629629629629629,
+          0.9285714285714286
+        ],
+        "Tobatokh_restrictive": [
+          null,
+          0.0,
+          1.0,
+          0.0,
+          0.07142857142857142
+        ]
+      }
+    },
+    {
+      "name": "frozen_manifest_before_after",
+      "status": "PASS",
+      "detail": "20 preserved artifacts"
+    },
+    {
+      "name": "frozen_outputs_unchanged_now",
+      "status": "PASS",
+      "detail": {
+        "missing": [],
+        "mismatches": []
+      }
+    },
+    {
+      "name": "dashboard_backup",
+      "status": "PASS",
+      "detail": "aa62d1c57b616c0943286d5028e2154130407a8cbbed50bb65423372f6cdc1a5"
+    },
+    {
+      "name": "presentation_backup",
+      "status": "PASS",
+      "detail": "19d323390c214d125ab72ded4907f0680eeae72ef4c5ce7fc319fd25929ce105"
+    },
+    {
+      "name": "exactly_six_slides",
+      "status": "PASS",
+      "detail": 6
+    },
+    {
+      "name": "ppt_shapes_inside_canvas",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "ppt_chapter_links",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "ppt_secondary_links",
+      "status": "PASS",
+      "detail": {
+        "slide3": [
+          "../dashboard/index.html#chapter-3",
+          "../dashboard/index.html#chapter-4"
+        ],
+        "slide6": [
+          "../dashboard/index.html#chapter-7",
+          "../../nasa_fire_storytelling_dashboard_20261124/index.html#uncertainty",
+          "../dashboard/index.html#chapter-7"
+        ]
+      }
+    },
+    {
+      "name": "ppt_counts_and_methods",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "ppt_case_dates",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "ppt_t300_timeline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "ppt_tob_n14_n15",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "ppt_forward_research",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "ppt_equation_images",
+      "status": "PASS",
+      "detail": "posterior and entropy rendered as embedded images"
+    },
+    {
+      "name": "six_slide_visual_preview",
+      "status": "PASS",
+      "detail": [
+        "slide_01.png",
+        "slide_02.png",
+        "slide_03.png",
+        "slide_04.png",
+        "slide_05.png",
+        "slide_06.png"
+      ]
+    },
+    {
+      "name": "presentation_pdf_exists",
+      "status": "PASS",
+      "detail": "1,022,831 bytes"
+    },
+    {
+      "name": "pdf_six_landscape_pages",
+      "status": "PASS",
+      "detail": {
+        "pages": 6,
+        "landscape": true
+      }
+    },
+    {
+      "name": "pdf_matches_latest_powerpoint_previews",
+      "status": "PASS",
+      "detail": "PPTX, six PNG previews, and PDF hashes agree with pdf_build_manifest.json"
+    },
+    {
+      "name": "pdf_visual_inspection",
+      "status": "PASS",
+      "detail": "PDF pages rasterized at 120 dpi and inspected as a six-page contact sheet; order, orientation, and readability passed"
+    },
+    {
+      "name": "github_pages_package_exists",
+      "status": "PASS",
+      "detail": {
+        "site": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard",
+        "zip": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard-deployment.zip"
+      }
+    },
+    {
+      "name": "github_pages_privacy_and_link_audit",
+      "status": "PASS",
+      "detail": {
+        "files_audited": 99,
+        "sensitive_findings": [],
+        "missing_local_links": []
+      }
+    },
+    {
+      "name": "github_pages_title",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "github_pages_zip_integrity",
+      "status": "PASS",
+      "detail": {
+        "bad_member": null,
+        "missing_required": []
+      }
+    },
+    {
+      "name": "github_pages_http_smoke",
+      "status": "PASS",
+      "detail": "Local HTTP checks returned 200 for the home page, robustness archive, KaTeX runtime, PPTX, PDF, and contact sheet"
+    },
+    {
+      "name": "public_url_verified",
+      "status": "SKIP",
+      "detail": "Proposed URL returned HTTP 404 on 2026-11-27; publication approval and deployment are still required"
+    },
+    {
+      "name": "public_links_and_qr_in_slides",
+      "status": "SKIP",
+      "detail": "Correctly deferred: no unverified public URL or QR code was added to the editable slides"
+    },
+    {
+      "name": "public_links_in_pdf",
+      "status": "SKIP",
+      "detail": "Correctly deferred: public PDF hyperlinks will be added only after the deployed URL is externally verified"
+    }
+  ],
+  "artifacts": {
+    "dashboard": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/dashboard/index.html",
+    "presentation": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/NASA_FIRE_external_meeting_current_footprint_6slides.pptx",
+    "presentation_pdf": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/Fire_Detection_Research_Presentation_6_Slides.pdf",
+    "contact_sheet": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/preview/contact_sheet.png",
+    "github_pages_package": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard",
+    "dashboard_sha256": "80efb121b4bcafed6116a94ad81fd39973ff85ceee6ef22c050f1ef965dd8000",
+    "presentation_sha256": "e5f73a8c9185c0e3796ad74650ca38f0467fd26ef7ed4c2b20f3601f101bae2f",
+    "presentation_pdf_sha256": "effb2f363837122c13b2f749073f5d9f4ce1473b54b8932a1bd1181a3c9385b6",
+    "contact_sheet_sha256": "2cd80cd74d96efc6e9f72c582fa5f9edec45d93aada501b82cf3c7e46776539c"
+  }
+}

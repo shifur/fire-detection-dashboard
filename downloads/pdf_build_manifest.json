@@ -1,0 +1,59 @@
+{
+  "built_utc": "2026-11-28T02:20:13.260122+00:00",
+  "source_powerpoint": "NASA_FIRE_external_meeting_current_footprint_6slides.pptx",
+  "source_powerpoint_sha256": "e5f73a8c9185c0e3796ad74650ca38f0467fd26ef7ed4c2b20f3601f101bae2f",
+  "page_count": 6,
+  "page_orientation": "landscape",
+  "page_source_pixels": {
+    "width": 1599,
+    "height": 900
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "file": "preview/slide_01.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "bd3ab227e4e509796b76132142032f36fce75d95970e263a856936be3f61d200"
+    },
+    {
+      "slide": 2,
+      "file": "preview/slide_02.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "c6a2b7881dbc921edf9eb2e3a65e8411f727cfac14fa0c96bd1d8975757c8b04"
+    },
+    {
+      "slide": 3,
+      "file": "preview/slide_03.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "fef39d3c80de6983fc717fc98e4ac5d10f21842c2a5c31ed4d7f60c044379dd4"
+    },
+    {
+      "slide": 4,
+      "file": "preview/slide_04.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "827ef1e4c35978b30c47acc84c4cde10cbc66ce1cf41acddd0103f4b3f5d9b01"
+    },
+    {
+      "slide": 5,
+      "file": "preview/slide_05.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "e0ed5e21ed68fa4ac18b93e19f804ebbd7ec2111edf147f76ddd77f4b8a6b9f8"
+    },
+    {
+      "slide": 6,
+      "file": "preview/slide_06.png",
+      "width_px": 1599,
+      "height_px": 900,
+      "sha256": "bb40a3cd4274962482cb6ec188f01f2d78ad3c720b84044dd9b2dea6ed0d8699"
+    }
+  ],
+  "output_pdf": "Fire_Detection_Research_Presentation_6_Slides.pdf",
+  "output_pdf_sha256": "effb2f363837122c13b2f749073f5d9f4ce1473b54b8932a1bd1181a3c9385b6",
+  "public_hyperlinks_embedded": false,
+  "public_hyperlinks_note": "No public link is embedded until the proposed GitHub Pages URL is published with approval and independently verified."
+}

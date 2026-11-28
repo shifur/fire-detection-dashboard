@@ -1,0 +1,954 @@
+{
+  "status": "PASS",
+  "checks_passed": 189,
+  "checks": [
+    {
+      "check": "supported_row_count",
+      "pass": true,
+      "detail": "36"
+    },
+    {
+      "check": "baseline_method_count",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "check": "uq_scenario_count",
+      "pass": true,
+      "detail": "25"
+    },
+    {
+      "check": "uq_method_scope",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "uq_baseline_equals_M0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "only_grid750_changes_confusion",
+      "pass": true,
+      "detail": "['grid_750']"
+    },
+    {
+      "check": "grid750_exact_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "method_TN_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "scenario_TN_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_VIIRS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_VIIRS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_VIIRS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_VIIRS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_VIIRS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_MODIS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_MODIS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_MODIS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_MODIS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_MODIS_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M0_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M0_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M0_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M0_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M0_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M1_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M1_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M1_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M1_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M1_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M2_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M2_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M2_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M2_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M2_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M3_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M3_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M3_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M3_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M3_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M4_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M4_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M4_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M4_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M4_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M5_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M5_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M5_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M5_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M5_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M6_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M6_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M6_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M6_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M6_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M7_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M7_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M7_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M7_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M7_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_BASELINE_METHOD_COMPARISON_M8_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_BASELINE_METHOD_COMPARISON_M8_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_BASELINE_METHOD_COMPARISON_M8_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_BASELINE_METHOD_COMPARISON_M8_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_BASELINE_METHOD_COMPARISON_M8_baseline_method_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_baseline",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_radius_1500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_500",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_750",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_grid_1000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1p5_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1p5_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1p5_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1p5_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1p5_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m1p5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m1p5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m1p5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m1p5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m1p5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v2_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v2_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v2_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v2_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v2_m1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_weight_v1_m2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_quality_strict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_quality_strict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_quality_strict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_quality_strict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_quality_strict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_e",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_w",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_w",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_w",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_w",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_w",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_ne",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_ne",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_ne",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_ne",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_ne",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_se",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_se",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_se",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_se",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_se",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_nw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_nw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_nw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_nw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_nw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_sw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_sw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_sw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_sw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_offset_sw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "denominator_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "precision_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "recall_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "specificity_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_30",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "f1_FROZEN_25_SCENARIO_M0_FAMILY_M0_STYLE_SCORE_GT_0_temporal_tau_30",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "supported_result_rows": 36,
+  "unsupported_rows_not_created": 200,
+  "conclusion": "Method variation and M0-family scenario variation are internally consistent and now explicitly separated."
+}
