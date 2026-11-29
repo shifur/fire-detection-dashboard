@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-29T00:01:22.651276+00:00",
+  "created_utc": "2026-11-29T01:16:01.537070+00:00",
   "website_title": "Fire Detection Dashboard",
   "publication_authorized": true,
   "public_url_verified": true,
@@ -9,7 +9,7 @@
     "proposed_url": "https://shifur.github.io/fire-detection-dashboard/",
     "proposed_url_check": "HTTP 200 and externally verified",
     "title_exact": true,
-    "files_audited": 130,
+    "files_audited": 132,
     "sensitive_findings": [],
     "missing_local_links": [],
     "excluded_by_design": [
@@ -588,8 +588,18 @@
     },
     {
       "path": "robustness/provenance/output_hashes.json",
-      "bytes": 8276,
-      "sha256": "3df71c86a935e7dac104a2ab33f0194a03f187d50e81f9aa20ba674cc112ea5f"
+      "bytes": 8626,
+      "sha256": "a0d27dc864666f9d544f0f476d177da1517e987336b133cb609bc4ef32503f5d"
+    },
+    {
+      "path": "robustness/provenance/public_browser_validation.json",
+      "bytes": 1358,
+      "sha256": "e21288810aaa0b48adfc5ebd5b087f9e362defee315cb27fe77a5ad22686d6f2"
+    },
+    {
+      "path": "robustness/reports/final_publication_validation.md",
+      "bytes": 2188,
+      "sha256": "0976c6a92ec33351a0e428f26634ffcb22ed1017fea7a6f493e95c27af2de8b6"
     },
     {
       "path": "robustness/reports/scientific_report.md",

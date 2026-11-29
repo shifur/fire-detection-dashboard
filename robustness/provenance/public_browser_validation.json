@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "verified_utc": "2026-11-29T00:12:00Z",
+  "scientific_content_commit": "5db1a6cd79babbd32304b8d92589b600b9c94230",
+  "public_urls": {
+    "main": "https://shifur.github.io/fire-detection-dashboard/",
+    "robustness": "https://shifur.github.io/fire-detection-dashboard/robustness/index.html#uncertainty",
+    "repository": "https://github.com/shifur/fire-detection-dashboard"
+  },
+  "http": {
+    "main_status": 200,
+    "robustness_status": 200
+  },
+  "byte_identity": {
+    "main_sha256": "6c9bf2a8532ac04cc403e39f621324a6c60c30933ba43b974c538f6e036f4f4b",
+    "robustness_sha256": "fc2822c9d89e2a6a6035b1c377d04c518ebb3d7ddad0098e720add34338746f8",
+    "live_matches_deployment_bundle": true
+  },
+  "desktop": {
+    "viewport": "1440x1000",
+    "page_status": 200,
+    "console_errors": 0,
+    "figures_loaded": 6,
+    "horizontal_overflow": false,
+    "uncertainty_anchor_resolved": true,
+    "interactive_result_card": "baseline M0: TP53 FP252 TN0 FN0; precision 0.174; recall 1.000; F1 0.296"
+  },
+  "mobile": {
+    "viewport": "390x844",
+    "page_status": 200,
+    "console_errors": 0,
+    "figures_loaded": 6,
+    "horizontal_overflow": false,
+    "uncertainty_anchor_resolved": true
+  },
+  "main_dashboard_integration": {
+    "updated_robustness_description_present": true,
+    "working_links_to_robustness_anchor": 2
+  }
+}

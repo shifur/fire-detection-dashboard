@@ -191,6 +191,16 @@
       "sha256": "369d2c3feb818a222e28d81ca8b01c5a9fab7c852e5eabebd674baf6a1baf929"
     },
     {
+      "bytes": 1358,
+      "path": "provenance/public_browser_validation.json",
+      "sha256": "e21288810aaa0b48adfc5ebd5b087f9e362defee315cb27fe77a5ad22686d6f2"
+    },
+    {
+      "bytes": 2188,
+      "path": "reports/final_publication_validation.md",
+      "sha256": "0976c6a92ec33351a0e428f26634ffcb22ed1017fea7a6f493e95c27af2de8b6"
+    },
+    {
       "bytes": 2506,
       "path": "reports/scientific_report.md",
       "sha256": "291fb3ece86f5be0caa12c034181fa8f9a0d0eccb081688c3b73961f4e33cf42"
