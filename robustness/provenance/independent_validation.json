@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "name": "25 scenarios",
+      "passed": true,
+      "detail": "25"
+    },
+    {
+      "name": "225 method-scenario rows",
+      "passed": true,
+      "detail": "225"
+    },
+    {
+      "name": "68,625 pixel predictions",
+      "passed": true,
+      "detail": "68625"
+    },
+    {
+      "name": "classification accounting",
+      "passed": true,
+      "detail": "UNKNOWN/ABSTAIN/CONFLICT remain outside confusion counts"
+    },
+    {
+      "name": "baseline count cross-check",
+      "passed": true,
+      "detail": "all M0\u2013M8"
+    },
+    {
+      "name": "baseline array identity",
+      "passed": true,
+      "detail": "15 evidence/state arrays"
+    },
+    {
+      "name": "16-pixel M2/M4 audit",
+      "passed": true,
+      "detail": "16 unique pixels per method; corrected baseline TN=0"
+    },
+    {
+      "name": "20 frozen hashes",
+      "passed": true,
+      "detail": "before = after = current"
+    },
+    {
+      "name": "dashboard anchors",
+      "passed": true,
+      "detail": "overview, method, artifact, results, uncertainty, comparison, provenance"
+    },
+    {
+      "name": "six scientific figures",
+      "passed": true,
+      "detail": "PNG decode and minimum size"
+    },
+    {
+      "name": "legacy archive",
+      "passed": true,
+      "detail": "triple_validation_discovery/fire_positive_execution/robustness_center_distance_archive_20261128"
+    }
+  ]
+}

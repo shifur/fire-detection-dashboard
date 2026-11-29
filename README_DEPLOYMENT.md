@@ -9,7 +9,7 @@ Proposed URL: `https://shifur.github.io/fire-detection-dashboard/`
 The public dashboard was externally verified at the proposed URL.
 
 The bundle contains the storytelling dashboard, local KaTeX runtime and fonts,
-curated case figures, the separate robustness archive, the editable six-slide
+curated case figures, the corrected footprint-overlap robustness analysis, the editable six-slide
 PowerPoint, the matching six-page PDF, and the slide-preview contact sheet. It
 does not contain raw satellite data, credentials, environment files, private keys,
 or frozen algorithm source code.

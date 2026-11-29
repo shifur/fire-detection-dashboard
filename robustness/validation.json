@@ -1,0 +1,12 @@
+{
+  "artifact_methods_passed": 2,
+  "baseline_checks_passed": 9,
+  "frozen_files_verified": 20,
+  "frozen_integrity_unchanged": true,
+  "matrix_rows": 225,
+  "method_count": 9,
+  "missing_conflict_abstention_policy": "excluded from confusion counts; never recoded NONFIRE",
+  "pixel_prediction_rows": 68625,
+  "scenario_count": 25,
+  "status": "PASS"
+}

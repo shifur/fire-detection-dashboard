@@ -8,7 +8,7 @@
     {
       "name": "dashboard_exists",
       "status": "PASS",
-      "detail": "63,018 bytes"
+      "detail": "63,143 bytes"
     },
     {
       "name": "public_facing_title",
@@ -396,7 +396,7 @@
       "name": "github_pages_privacy_and_link_audit",
       "status": "PASS",
       "detail": {
-        "files_audited": 100,
+        "files_audited": 130,
         "sensitive_findings": [],
         "missing_local_links": []
       }
@@ -425,7 +425,7 @@
     {
       "name": "github_pages_http_smoke",
       "status": "PASS",
-      "detail": "Local HTTP checks returned 200 for the home page, robustness archive, KaTeX runtime, PPTX, PDF, and contact sheet"
+      "detail": "Local HTTP checks returned 200 for the home page, corrected robustness dashboard, KaTeX runtime, PPTX, PDF, and contact sheet"
     },
     {
       "name": "public_browser_validation",
@@ -468,7 +468,7 @@
     "presentation_pdf": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/Fire_Detection_Research_Presentation_6_Slides.pdf",
     "contact_sheet": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/presentation/preview/contact_sheet.png",
     "github_pages_package": "triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard",
-    "dashboard_sha256": "1b2bc076301b7a5529eaf53908d28c6f97ff02c203c86f402f91659536f07e4e",
+    "dashboard_sha256": "38ec242072473b7a4307d0d2f20e88ef4d9be2dbaafe76748aa3fdcfe4cd4772",
     "presentation_sha256": "1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135",
     "presentation_pdf_sha256": "72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396",
     "contact_sheet_sha256": "e2a877598a5b1eb233e226e1417f46f6570770108a53caf996ecd46e37029a12"

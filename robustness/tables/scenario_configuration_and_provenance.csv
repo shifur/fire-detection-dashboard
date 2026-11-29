@@ -1,0 +1,26 @@
+scenario_id,legacy_scenario_id,scenario_family,scenario_value,grid_resolution_m,minimum_overlap_fraction,positive_overlap_tolerance_m2,viirs_weight,modis_weight,quality_screen,modis_offset_x_m,modis_offset_y_m,temporal_tau_minutes,actual_viirs_modis_delta_seconds,definition_status,mapping_policy
+baseline,baseline,baseline,"""positive overlap""",375.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+overlap_001,radius_500,overlap_fraction,0.01,375.0,0.01,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,REVISED_FROM_RETIRED_CENTER_RADIUS,native polygon-grid positive intersection; max categorical evidence
+overlap_005,radius_750,overlap_fraction,0.05,375.0,0.05,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,REVISED_FROM_RETIRED_CENTER_RADIUS,native polygon-grid positive intersection; max categorical evidence
+overlap_010,radius_1250,overlap_fraction,0.1,375.0,0.1,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,REVISED_FROM_RETIRED_CENTER_RADIUS,native polygon-grid positive intersection; max categorical evidence
+overlap_025,radius_1500,overlap_fraction,0.25,375.0,0.25,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,REVISED_FROM_RETIRED_CENTER_RADIUS,native polygon-grid positive intersection; max categorical evidence
+grid_500,grid_500,grid_resolution,500,500.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+grid_750,grid_750,grid_resolution,750,750.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+grid_1000,grid_1000,grid_resolution,1000,1000.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+weight_v1p5_m1,weight_v1p5_m1,sensor_weight,"[1.5, 1.0]",375.0,0.0,1e-06,1.5,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+weight_v1_m1p5,weight_v1_m1p5,sensor_weight,"[1.0, 1.5]",375.0,0.0,1e-06,1.0,1.5,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+weight_v2_m1,weight_v2_m1,sensor_weight,"[2.0, 1.0]",375.0,0.0,1e-06,2.0,1.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+weight_v1_m2,weight_v1_m2,sensor_weight,"[1.0, 2.0]",375.0,0.0,1e-06,1.0,2.0,baseline,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+quality_strict,quality_strict,quality,"""strict""",375.0,0.0,1e-06,1.0,1.0,strict,0.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_e,offset_e,spatial_perturbation,"[250, 0]",375.0,0.0,1e-06,1.0,1.0,baseline,250.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_w,offset_w,spatial_perturbation,"[-250, 0]",375.0,0.0,1e-06,1.0,1.0,baseline,-250.0,0.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_n,offset_n,spatial_perturbation,"[0, 250]",375.0,0.0,1e-06,1.0,1.0,baseline,0.0,250.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_s,offset_s,spatial_perturbation,"[0, -250]",375.0,0.0,1e-06,1.0,1.0,baseline,0.0,-250.0,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_ne,offset_ne,spatial_perturbation,"[176.777, 176.777]",375.0,0.0,1e-06,1.0,1.0,baseline,176.777,176.777,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_se,offset_se,spatial_perturbation,"[176.777, -176.777]",375.0,0.0,1e-06,1.0,1.0,baseline,176.777,-176.777,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_nw,offset_nw,spatial_perturbation,"[-176.777, 176.777]",375.0,0.0,1e-06,1.0,1.0,baseline,-176.777,176.777,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+offset_sw,offset_sw,spatial_perturbation,"[-176.777, -176.777]",375.0,0.0,1e-06,1.0,1.0,baseline,-176.777,-176.777,,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+temporal_tau_1,temporal_tau_1,temporal_weight,1,375.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,1.0,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+temporal_tau_5,temporal_tau_5,temporal_weight,5,375.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,5.0,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+temporal_tau_10,temporal_tau_10,temporal_weight,10,375.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,10.0,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence
+temporal_tau_30,temporal_tau_30,temporal_weight,30,375.0,0.0,1e-06,1.0,1.0,baseline,0.0,0.0,30.0,165.697566,OBJECTIVE_PRESERVED,native polygon-grid positive intersection; max categorical evidence

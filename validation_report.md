@@ -18,14 +18,14 @@
 - Six refreshed high-resolution PNG previews and the contact sheet were visually inspected for hierarchy, clipping, density, and table readability.
 - The mandatory six-page landscape PDF was assembled from those current previews, rasterized again, and visually inspected page by page.
 - The GitHub Pages bundle passed a local confidentiality scan and link audit; raw datasets, credentials, frozen source code, and controlled pixel traces are excluded.
-- The public dashboard and robustness archive return HTTP 200 at `https://shifur.github.io/fire-detection-dashboard/` and passed unauthenticated Chromium checks on desktop and mobile layouts.
+- The public dashboard and corrected robustness analysis return HTTP 200 at `https://shifur.github.io/fire-detection-dashboard/` and passed unauthenticated Chromium checks on desktop and mobile layouts.
 - All six PowerPoint slides contain visible public hyperlink objects; the six PDF pages contain matching URI annotations. No QR codes are present.
 
 ## Checks
 
 | Check | Status | Detail |
 |---|---|---|
-| dashboard_exists | PASS | 63,018 bytes |
+| dashboard_exists | PASS | 63,143 bytes |
 | public_facing_title | PASS |  |
 | seven_chapters | PASS | chapter-1 through chapter-7; former standalone synthesis chapter removed |
 | forward_looking_opening | PASS |  |
@@ -77,11 +77,11 @@
 | pdf_public_link_annotations | PASS | {'expected': [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']], 'actual': [['https://shifur.github.io/fire-detection-dashboard/'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-2'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-3'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-5'], ['https://shifur.github.io/fire-detection-dashboard/#chapter-6'], ['https://shifur.github.io/fire-detection-dashboard/', 'https://shifur.github.io/fire-detection-dashboard/']]} |
 | pdf_no_qr_codes | PASS | The PDF is generated from the six QR-free slide previews; only URI annotations are added |
 | github_pages_package_exists | PASS | {'site': 'triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard', 'zip': 'triple_validation_discovery/fire_positive_execution/external_meeting_current_footprint_20261127/github_pages/fire-detection-dashboard-deployment.zip'} |
-| github_pages_privacy_and_link_audit | PASS | {'files_audited': 100, 'sensitive_findings': [], 'missing_local_links': []} |
+| github_pages_privacy_and_link_audit | PASS | {'files_audited': 130, 'sensitive_findings': [], 'missing_local_links': []} |
 | github_pages_title | PASS |  |
 | github_pages_publication_state | PASS | {'authorized': True, 'verified': True} |
 | github_pages_zip_integrity | PASS | {'bad_member': None, 'missing_required': []} |
-| github_pages_http_smoke | PASS | Local HTTP checks returned 200 for the home page, robustness archive, KaTeX runtime, PPTX, PDF, and contact sheet |
+| github_pages_http_smoke | PASS | Local HTTP checks returned 200 for the home page, corrected robustness dashboard, KaTeX runtime, PPTX, PDF, and contact sheet |
 | public_browser_validation | PASS | {'title': True, 'sevenChapters': True, 'sevenNavigationAnchors': True, 'nineMethodButtons': True, 'methodInteraction': True, 'expandableInteraction': True, 'equationsRendered': True, 'figuresLoaded': True, 'scientificTablesPresent': True, 'noInternalPaths': True, 'desktopNoHorizontalOverflow': True, 'mobileNoHorizontalOverflow': True, 'mobileFiguresLoaded': True} |
 | public_url_verified | PASS | Unauthenticated HTTP 200 and browser validation passed: https://shifur.github.io/fire-detection-dashboard/ |
 | public_robustness_url_verified | PASS | Unauthenticated HTTP 200: https://shifur.github.io/fire-detection-dashboard/robustness/ |
@@ -89,7 +89,7 @@
 
 ## Artifact hashes
 
-- Dashboard: `1b2bc076301b7a5529eaf53908d28c6f97ff02c203c86f402f91659536f07e4e`
+- Dashboard: `38ec242072473b7a4307d0d2f20e88ef4d9be2dbaafe76748aa3fdcfe4cd4772`
 - PowerPoint: `1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135`
 - Six-page PDF: `72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396`
 - Contact sheet: `e2a877598a5b1eb233e226e1417f46f6570770108a53caf996ecd46e37029a12`

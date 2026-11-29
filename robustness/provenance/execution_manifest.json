@@ -1,0 +1,37 @@
+{
+  "aggregation": "maximum categorical evidence; all contributing source IDs preserved by imported implementation",
+  "completed_utc": "2026-11-28T23:56:29.570453+00:00",
+  "experiment": "Tagagawik 25-scenario M0-M8 footprint-overlap robustness rerun",
+  "frozen_files_verified": 20,
+  "landsat_used_as_fusion_input": false,
+  "legacy_archive": "triple_validation_discovery/fire_positive_execution/robustness_center_distance_archive_20261128",
+  "matrix_rows": 225,
+  "method_count": 9,
+  "positive_overlap_tolerance_m2": 1e-06,
+  "revised_family": {
+    "fractions": [
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "replacement": "minimum native-footprint overlap-fraction sensitivity",
+    "retired": "center-distance matching-radius sensitivity"
+  },
+  "scenario_count": 25,
+  "source_implementation": "triple_validation_discovery/fire_positive_execution/footprint_overlap_mapping_comparison_20261127/code/run_comparison.py",
+  "source_implementation_sha256": "25acc2be87600e3bb39b6fab9ff6bc1685d728893ff2c8615014f57b9b6094af",
+  "status": "COMPLETE_VERIFIED",
+  "validation": {
+    "artifact_methods_passed": 2,
+    "baseline_checks_passed": 9,
+    "frozen_files_verified": 20,
+    "frozen_integrity_unchanged": true,
+    "matrix_rows": 225,
+    "method_count": 9,
+    "missing_conflict_abstention_policy": "excluded from confusion counts; never recoded NONFIRE",
+    "pixel_prediction_rows": 68625,
+    "scenario_count": 25,
+    "status": "PASS"
+  }
+}
