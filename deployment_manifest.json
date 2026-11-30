@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-29T01:16:01.537070+00:00",
+  "created_utc": "2026-11-30T17:22:26.182415+00:00",
   "website_title": "Fire Detection Dashboard",
   "publication_authorized": true,
   "public_url_verified": true,
@@ -9,7 +9,7 @@
     "proposed_url": "https://shifur.github.io/fire-detection-dashboard/",
     "proposed_url_check": "HTTP 200 and externally verified",
     "title_exact": true,
-    "files_audited": 132,
+    "files_audited": 137,
     "sensitive_findings": [],
     "missing_local_links": [],
     "excluded_by_design": [
@@ -367,29 +367,59 @@
       "sha256": "e6bfe5deebd4c7ccd272055bab63bd3ab2c73b907b6e6a22d352740a81381fd4"
     },
     {
-      "path": "downloads/Fire_Detection_Research_Presentation_6_Slides.pdf",
-      "bytes": 1024906,
-      "sha256": "72a37188cc38472fae08cca6fec38adb873320d5056d7e7d462bad24a327d396"
+      "path": "downloads/Fire_Detection_Research_Presentation.pdf",
+      "bytes": 1010998,
+      "sha256": "aebb4ae10bfab3c5aff555ba4043ccb8e562bc0d1728cda1c26a93654bac1712"
     },
     {
-      "path": "downloads/NASA_FIRE_external_meeting_current_footprint_6slides.pptx",
-      "bytes": 545926,
-      "sha256": "1722f4e100d5d07f2c5e6220d28f911d2da86776c2d795d5e4aa530de245b135"
+      "path": "downloads/Fire_Detection_Research_Presentation.pptx",
+      "bytes": 632729,
+      "sha256": "77cff7cb3cb919918de36867541c4ff28f3682a2c1400e54212914623cdef9d6"
+    },
+    {
+      "path": "downloads/Fire_Detection_Research_Presentation_Preview.png",
+      "bytes": 717233,
+      "sha256": "7b0555fb70792b1c8d9bccc916052088a17b10d95ae351b9e7b70b9d9fae9dd6"
     },
     {
       "path": "downloads/pdf_build_manifest.json",
-      "bytes": 4503,
-      "sha256": "374b19a3538c81d9ddce86ab2f36fecff238f379de7e2f5f69a94bde004bad47"
+      "bytes": 2749,
+      "sha256": "1027c9d9de5bb06e6f066d787c3da6bbed6265787f861911872cd62b312c2dd3"
     },
     {
-      "path": "downloads/slide_preview_contact_sheet.png",
-      "bytes": 854758,
-      "sha256": "e2a877598a5b1eb233e226e1417f46f6570770108a53caf996ecd46e37029a12"
+      "path": "downloads/presentation-previews/slide-01.png",
+      "bytes": 94494,
+      "sha256": "5a9adcc0b73fbd03e3c7bb1062e765bba8062ff8d1f7bfc9c1238e44ec25eb83"
+    },
+    {
+      "path": "downloads/presentation-previews/slide-02.png",
+      "bytes": 116856,
+      "sha256": "322b08d815e30db837fb70b4e14f64dfb53b447b9b0187280769daa1192a5f38"
+    },
+    {
+      "path": "downloads/presentation-previews/slide-03.png",
+      "bytes": 104120,
+      "sha256": "618bed4a453d8b02872d6354b9f610712b5aadb10f61d5b2d32885f7a7400e64"
+    },
+    {
+      "path": "downloads/presentation-previews/slide-04.png",
+      "bytes": 252519,
+      "sha256": "5891c9b3182bc031d43b66ed3859be7c4515668a52cea9e8acda66d1960c1b27"
+    },
+    {
+      "path": "downloads/presentation-previews/slide-05.png",
+      "bytes": 194446,
+      "sha256": "eca43d68e58bfff92f45e36e777f07a37066c1755467c8515e458ef03ce98035"
+    },
+    {
+      "path": "downloads/presentation-previews/slide-06.png",
+      "bytes": 161797,
+      "sha256": "607d35d884f7ffd1573b9153ffe6bc0383a3754ca3399a8871d96c63bdb3fee1"
     },
     {
       "path": "index.html",
-      "bytes": 62985,
-      "sha256": "6c9bf2a8532ac04cc403e39f621324a6c60c30933ba43b974c538f6e036f4f4b"
+      "bytes": 63037,
+      "sha256": "d6650f4715ea3059501cc1b9e6a0bf07251616f05987db13f15f271f54ae5337"
     },
     {
       "path": "publication_browser_validation.json",
