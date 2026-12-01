@@ -1,0 +1,193 @@
+{
+  "validated_utc": "2026-12-01T13:51:23.759402+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "page_files_exist",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "page_title",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "two_objectives",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "fourteen_steps_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "faq_23_questions",
+      "status": "PASS",
+      "detail": 23
+    },
+    {
+      "name": "main_navigation_link",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "return_main_links",
+      "status": "PASS",
+      "detail": 3
+    },
+    {
+      "name": "local_katex",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no_aster",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "proposed_not_completed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "landsat_not_fusion_input",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "m0_m8_baselines",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "joint_dependence_not_independence",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "unknown_not_nonfire",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "verified_tolerance",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "verified_aggregation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "verified_tagagawik_counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "tobatokh_language",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "implementation_distinction",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "interactive_geometry_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "interactive_bayesian_present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "illustrations_labelled",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no_internal_paths_or_secrets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "main_dashboard_only_navigation_changed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "area_ratios",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "geometry_exhaustive",
+      "status": "PASS",
+      "detail": {
+        "positions": 140625,
+        "counts": [
+          9,
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "name": "joint_probability_valid",
+      "status": "PASS",
+      "detail": 10125
+    },
+    {
+      "name": "posterior_normalization",
+      "status": "PASS",
+      "detail": 5000
+    },
+    {
+      "name": "pseudoreplication_values",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "twenty_frozen_artifacts_unchanged",
+      "status": "PASS",
+      "detail": {
+        "count": 20,
+        "missing": [],
+        "mismatches": []
+      }
+    },
+    {
+      "name": "all_local_links_resolve",
+      "status": "PASS",
+      "detail": []
+    }
+  ],
+  "artifacts": {
+    "index_sha256": "e55b669cc489a5c425ee20a7866c3158fe7d1ab6134b35e7e14d049896b5bcda",
+    "styles_sha256": "527b33d388623507147c263a5ce2c85a92849f84bcac480569406e338df5a67b",
+    "script_sha256": "d0e7cd6d4ebe1344111ceaa6d501d8a2cbfa246f1940a851ed6f0ff30297b2a4",
+    "main_dashboard_sha256": "3c930647621625dbada14bfc90760b54a939f57614ab2cf4f1324f6d85ac23e2"
+  },
+  "mathematical_details": {
+    "modis_landsat": 1111.111111111111,
+    "viirs_landsat": 156.25,
+    "modis_grid": 7.111111111111111,
+    "geometry_positions": 140625,
+    "geometry_counts": [
+      9,
+      12,
+      16
+    ],
+    "joint_tests": 10125,
+    "default_joint_posterior": 0.8267349790405216,
+    "beta_one_interval": "[0.158114, 0.987421]",
+    "beta_nine_interval": "[0.691503, 0.997471]"
+  }
+}

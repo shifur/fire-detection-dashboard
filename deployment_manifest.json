@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-11-30T17:22:26.182415+00:00",
+  "created_utc": "2026-12-01T13:53:36.584217+00:00",
   "website_title": "Fire Detection Dashboard",
   "publication_authorized": true,
   "public_url_verified": true,
@@ -9,7 +9,7 @@
     "proposed_url": "https://shifur.github.io/fire-detection-dashboard/",
     "proposed_url_check": "HTTP 200 and externally verified",
     "title_exact": true,
-    "files_audited": 137,
+    "files_audited": 148,
     "sensitive_findings": [],
     "missing_local_links": [],
     "excluded_by_design": [
@@ -418,8 +418,63 @@
     },
     {
       "path": "index.html",
-      "bytes": 63037,
-      "sha256": "d6650f4715ea3059501cc1b9e6a0bf07251616f05987db13f15f271f54ae5337"
+      "bytes": 63093,
+      "sha256": "3c930647621625dbada14bfc90760b54a939f57614ab2cf4f1324f6d85ac23e2"
+    },
+    {
+      "path": "proposed-methodology/app.js",
+      "bytes": 9959,
+      "sha256": "d0e7cd6d4ebe1344111ceaa6d501d8a2cbfa246f1940a851ed6f0ff30297b2a4"
+    },
+    {
+      "path": "proposed-methodology/index.html",
+      "bytes": 58510,
+      "sha256": "e55b669cc489a5c425ee20a7866c3158fe7d1ab6134b35e7e14d049896b5bcda"
+    },
+    {
+      "path": "proposed-methodology/reports/frozen-artifact-preservation.md",
+      "bytes": 438,
+      "sha256": "00f6363624becf26f5d40a573428ab1aaf64dd92312e95cdbb35f2867143b3c0"
+    },
+    {
+      "path": "proposed-methodology/reports/mathematical-validation.md",
+      "bytes": 1487,
+      "sha256": "5bb8c038d9d7961b86f90219f7e6fd10493e55b82854090bfe9d0a023f537eee"
+    },
+    {
+      "path": "proposed-methodology/reports/scientific-validation.md",
+      "bytes": 2974,
+      "sha256": "ed725f21ba9ec9183b433639be0e4ff03b09aa7448905b6d62bbc467b6104ecc"
+    },
+    {
+      "path": "proposed-methodology/reports/validation.json",
+      "bytes": 4021,
+      "sha256": "da91b90d5d3481397878c8be50c24c0e03e804e7ce4503b8a7030fb369069e2f"
+    },
+    {
+      "path": "proposed-methodology/screenshots/bayesian-calculator.png",
+      "bytes": 235466,
+      "sha256": "bce640127dd249da7d8230c04c098c178aefa41d2ace8f84f029010151c58913"
+    },
+    {
+      "path": "proposed-methodology/screenshots/footprint-alignment-interaction.png",
+      "bytes": 512827,
+      "sha256": "7ee1568798d7cfaa95f9bf23ba48d66cbec9fc61bd9347dab7701e861909875b"
+    },
+    {
+      "path": "proposed-methodology/screenshots/proposed-methodology-desktop-full.png",
+      "bytes": 3828111,
+      "sha256": "2aee3c0834c9c5603380bc121e7765de727ece1314022136e9033b1b608cbcb3"
+    },
+    {
+      "path": "proposed-methodology/screenshots/proposed-methodology-mobile-full.png",
+      "bytes": 3184573,
+      "sha256": "d93619e35c9799c74458a910f1b4a3bad5c529d1b2a5da280c9eaa274c498db2"
+    },
+    {
+      "path": "proposed-methodology/styles.css",
+      "bytes": 19304,
+      "sha256": "527b33d388623507147c263a5ce2c85a92849f84bcac480569406e338df5a67b"
     },
     {
       "path": "publication_browser_validation.json",

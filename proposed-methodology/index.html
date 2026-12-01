@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Proposed footprint-aware Bayesian methodology for VIIRS–MODIS active-fire detection and uncertainty research.">
+  <title>Proposed Methodology · Fire Detection Dashboard</title>
+  <link rel="stylesheet" href="../assets/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to proposed methodology</a>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">NASA FIRE · Proposed research methodology</p>
+      <h1>From coarse satellite evidence to defensible fire probabilities</h1>
+      <p class="lead">A step-by-step explanation of why spatial support, duplicated evidence, timing, and sensor dependence matter—and how a footprint-aware Bayesian model could address them.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#objectives">Start with the research objectives</a>
+        <a class="button secondary" href="../">Return to the completed research dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="topnav" aria-label="Proposed methodology sections">
+    <div class="topnav-inner">
+      <a class="brand" href="#top">Proposed Methodology</a>
+      <div class="navlinks">
+        <a href="#objectives">Objectives</a>
+        <a href="#native-meaning">Native evidence</a>
+        <a href="#scale-mismatch">Scale mismatch</a>
+        <a href="#fusion-grid">Fusion grid</a>
+        <a href="#pseudoreplication">Dependence</a>
+        <a href="#bayesian-framework">Bayesian framework</a>
+        <a href="#evaluation">Evaluation</a>
+        <a href="#faq">FAQ</a>
+        <a href="../">Main dashboard</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="section" id="objectives">
+      <div class="section-label">Research direction</div>
+      <h2>Two objectives, neither guaranteed by fusion</h2>
+      <p class="intro">Combining satellites is useful only if it answers a clearer scientific question than either sensor alone. The proposed work keeps detection performance and uncertainty quantification separate, then evaluates both with independent reference evidence.</p>
+      <div class="objectives">
+        <article class="objective"><b>Objective 1</b><h3>Improve active-fire detection accuracy</h3><p>Investigate whether VIIRS and MODIS together identify more independently confirmed fires, reduce false alarms, or localize fire more effectively than either satellite alone.</p></article>
+        <article class="objective"><b>Objective 2</b><h3>Quantify and reduce uncertainty</h3><p>Investigate whether the combined observations add information about the underlying fire state while producing probabilities that remain well calibrated.</p></article>
+      </div>
+      <div class="callout"><strong>Scientific safeguard:</strong> sensor agreement can strengthen evidence that both instruments observed a thermal signal, but it does not automatically prove a finer-scale fire location, improve classification accuracy, or reduce uncertainty.</div>
+      <p class="small muted"><strong>Satellite roles:</strong> VIIRS and MODIS are fusion inputs. Landsat supplies independent reference evidence and is never a fusion input.</p>
+      <div class="question-flow" aria-label="Questions guiding each methodology section">
+        <div><b>Problem</b>What does the satellite actually observe?</div>
+        <div><b>Cause</b>How do space, time, and sensor behavior create ambiguity?</div>
+        <div><b>Proposed response</b>What model connects native evidence to an unknown fire state?</div>
+        <div><b>Evaluation</b>What independent evidence would show that the response helps?</div>
+      </div>
+    </section>
+
+    <section class="section" id="native-meaning">
+      <div class="section-label">Step 1 · Measurement meaning</div>
+      <h2>What does a native satellite FIRE observation mean?</h2>
+      <p class="intro">A satellite FIRE label belongs to one native observation footprint. It says that the sensor detected active-fire evidence somewhere within that support. It does not say that the entire footprint is burning or reveal the exact subpixel fire location.</p>
+
+      <figure class="scale-box">
+        <div class="figure-title">Nominal footprint widths shown at one common scale</div>
+        <svg class="scale-svg" viewBox="0 0 1100 410" role="img" aria-labelledby="scale-title scale-desc">
+          <title id="scale-title">Relative nominal sizes of MODIS, VIIRS, and Landsat pixels</title>
+          <desc id="scale-desc">A 1000 metre MODIS square is much larger than a 375 metre VIIRS square and a 30 metre Landsat square. Side lengths are drawn at the same scale.</desc>
+          <rect x="55" y="55" width="280" height="280" rx="8" fill="#f4d1bf" stroke="#d46a3a" stroke-width="6"/>
+          <text x="195" y="190" text-anchor="middle" font-size="28" font-weight="800" fill="#843715">MODIS</text>
+          <text x="195" y="224" text-anchor="middle" font-size="22" fill="#843715">1,000 m</text>
+          <line x1="55" y1="360" x2="335" y2="360" stroke="#d46a3a" stroke-width="4"/>
+          <text x="195" y="392" text-anchor="middle" font-size="18" fill="#586674">nominal width</text>
+          <rect x="440" y="230" width="105" height="105" rx="6" fill="#bfe3eb" stroke="#157a9c" stroke-width="6"/>
+          <text x="492" y="273" text-anchor="middle" font-size="20" font-weight="800" fill="#0d5b75">VIIRS</text>
+          <text x="492" y="301" text-anchor="middle" font-size="17" fill="#0d5b75">375 m</text>
+          <line x1="440" y1="360" x2="545" y2="360" stroke="#157a9c" stroke-width="4"/>
+          <rect x="680" y="327" width="8.4" height="8.4" fill="#f2b134" stroke="#6f5506" stroke-width="2"/>
+          <line x1="684" y1="331" x2="780" y2="250" stroke="#6f5506" stroke-width="2"/>
+          <text x="790" y="246" font-size="21" font-weight="800" fill="#6f5506">Landsat</text>
+          <text x="790" y="274" font-size="18" fill="#6f5506">30 m</text>
+          <text x="680" y="392" font-size="18" fill="#586674">Nominal dimensions; actual native geometry varies with scan and viewing position.</text>
+        </svg>
+        <figcaption>The drawing uses a single linear scale: MODIS 1,000 m, VIIRS 375 m, and Landsat 30 m. These are nominal dimensions, not guarantees that every ground footprint is a perfect aligned square.</figcaption>
+      </figure>
+
+      <div class="grid">
+        <figure class="span-7">
+          <div class="figure-title">One native MODIS observation, one small hypothetical fire</div>
+          <svg viewBox="0 0 760 430" role="img" aria-labelledby="native-fire-title native-fire-desc">
+            <title id="native-fire-title">A small fire region inside a larger MODIS footprint</title>
+            <desc id="native-fire-desc">The orange outline is a MODIS observation footprint, the red patch is hypothetical fire, and the pale area is nonburning ground.</desc>
+            <rect x="80" y="45" width="470" height="330" rx="14" fill="#edf3f5" stroke="#d46a3a" stroke-width="8"/>
+            <path d="M310 230 C340 190 410 205 425 246 C438 280 392 301 347 286 C308 273 287 258 310 230Z" fill="#d94c3d" stroke="#fff" stroke-width="7"/>
+            <text x="315" y="90" text-anchor="middle" font-size="26" font-weight="800" fill="#7e3a19">Native observation footprint</text>
+            <text x="370" y="250" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">hypothetical fire</text>
+            <line x1="555" y1="90" x2="660" y2="90" stroke="#d46a3a" stroke-width="7"/>
+            <text x="670" y="97" font-size="18" fill="#18212b">footprint boundary</text>
+            <rect x="555" y="135" width="24" height="24" rx="4" fill="#d94c3d"/>
+            <text x="590" y="154" font-size="18" fill="#18212b">actual fire region</text>
+            <rect x="555" y="183" width="24" height="24" rx="4" fill="#edf3f5" stroke="#aab9c1"/>
+            <text x="590" y="202" font-size="18" fill="#18212b">surrounding terrain</text>
+            <rect x="555" y="260" width="150" height="56" rx="10" fill="#f4d1bf" stroke="#d46a3a" stroke-width="3"/>
+            <text x="630" y="294" text-anchor="middle" font-size="21" font-weight="850" fill="#7e3a19">FIRE detected</text>
+          </svg>
+          <figcaption>Conceptual illustration. The categorical detection is associated with the footprint; the small fire patch is not an observed subpixel location.</figcaption>
+        </figure>
+        <div class="card span-5">
+          <h3>What is observed—and what remains unknown?</h3>
+          <ul>
+            <li><strong>Observed:</strong> native thermal and quality measurements, interpreted by a sensor-specific detector.</li>
+            <li><strong>Reported:</strong> FIRE, NONFIRE, or unavailable evidence for that observation.</li>
+            <li><strong>Not directly resolved:</strong> the exact position, shape, temperature distribution, or burning fraction inside the footprint.</li>
+          </ul>
+          <div class="callout red"><strong>Key distinction:</strong> “FIRE evidence within this footprint” is not equivalent to “every location in this footprint is on fire.”</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="scale-mismatch">
+      <div class="section-label">Step 2 · The problem before fusion</div>
+      <h2>Spatial uncertainty exists even when evaluating one satellite</h2>
+      <p class="intro">Comparing a coarse categorical observation with many finer Landsat pixels changes the question. A correct footprint-level detection can look like many fine-resolution false positives if the coarse FIRE label is assigned uniformly to every intersecting 30 m location.</p>
+
+      <div class="pixel-demo">
+        <article class="card">
+          <h3>MODIS versus Landsat</h3>
+          <div class="pixel-grid" aria-label="MODIS footprint containing a small Landsat fire cluster"><div class="fire-cluster"></div></div>
+          <div class="math-display">\[\frac{1000^2}{30^2}\approx1111.11\]</div>
+          <p>One nominal MODIS footprint has the area of about 1,111 Landsat pixel areas. This is an area ratio—not an exact count of intersecting pixels, which depends on footprint geometry and alignment.</p>
+        </article>
+        <article class="card">
+          <h3>VIIRS versus Landsat</h3>
+          <div class="pixel-grid viirs" aria-label="VIIRS footprint containing a small Landsat fire cluster"><div class="fire-cluster"></div></div>
+          <div class="math-display">\[\frac{375^2}{30^2}=156.25\]</div>
+          <p>VIIRS is finer than MODIS, but a nominal footprint still spans the area of about 156 Landsat pixels. The same localization ambiguity remains.</p>
+        </article>
+      </div>
+      <div class="callout blue"><strong>Illustrative logic:</strong> if the detector correctly reports FIRE somewhere in a footprint but the FIRE label is copied to every finer pixel, the fire cluster is counted as correct while surrounding nonburning pixels may be counted as false positives. That does not by itself show that the native detector was wrong.</div>
+
+      <h3>Two evaluation objectives answer different questions</h3>
+      <div class="comparison-lenses">
+        <article class="lens native">
+          <h4>Native footprint-level detection</h4>
+          <p><strong>Question:</strong> Was active fire present somewhere within the ground support observed by the native satellite measurement?</p>
+          <p><strong>Strength:</strong> matches the support of the coarse observation.</p>
+          <p><strong>Limitation:</strong> does not evaluate exact subpixel localization.</p>
+        </article>
+        <article class="lens local">
+          <h4>Fine-resolution localization</h4>
+          <p><strong>Question:</strong> Which 30 m reference locations are classified correctly after coarse evidence is represented at a finer scale?</p>
+          <p><strong>Strength:</strong> reveals spatial overextension and localization error.</p>
+          <p><strong>Limitation:</strong> mixes detector behavior with the representation used to transfer evidence across scales.</p>
+        </article>
+      </div>
+
+      <div class="verified">
+        <div><strong>Verified project workflow.</strong> The current headline VIIRS and MODIS confusion matrices are grid-aligned: native evidence is assigned to the common 375 m grid by footprint overlap, then each 30 m Landsat support polygon is evaluated against the resulting sensor grid. A preserved earlier baseline evaluates Landsat support directly against reconstructed native footprints. These are distinct representations; in Tagagawik and Tobatokh their individual-sensor counts happen to agree.</div>
+      </div>
+      <p class="small muted">This distinction also keeps the earlier native-footprint reference validation separate from the later Landsat pixel-level fusion-grid evaluation. The current dashboard tables should not be described as 305 independent native MODIS or VIIRS observations.</p>
+    </section>
+
+    <section class="section" id="fusion-grid">
+      <div class="section-label">Step 3 · Common grid / Step 4 · Alignment</div>
+      <h2>The fusion grid adds a representation layer</h2>
+      <p class="intro">VIIRS and MODIS do not share the same native pixels. The current deterministic experiment therefore uses an independent regular 375 m × 375 m grid. A reconstructed native observation contributes to a cell when their polygons have positive intersection area above a numerical tolerance.</p>
+      <div class="grid">
+        <div class="card span-6">
+          <h3>Current footprint-overlap assignment</h3>
+          <div class="math-display">\[|P_j^s\cap G_i|>\epsilon,\qquad \epsilon=10^{-6}\ \mathrm{m}^2\]</div>
+          <ul>
+            <li><span class="math-inline">\(P_j^s\)</span>: reconstructed native-geolocation footprint of observation <span class="math-inline">\(j\)</span> from sensor <span class="math-inline">\(s\)</span>.</li>
+            <li><span class="math-inline">\(G_i\)</span>: regular fusion grid cell <span class="math-inline">\(i\)</span>.</li>
+            <li><span class="math-inline">\(\epsilon\)</span>: numerical area tolerance verified in the current implementation.</li>
+          </ul>
+          <p>All eligible overlapping sources are retained in provenance. Their categorical evidence is aggregated by the frozen maximum-evidence rule. Unsupported cells remain missing rather than being invented as NONFIRE.</p>
+        </div>
+        <div class="card span-6">
+          <h3>What the correction solves—and does not solve</h3>
+          <p><strong>It solves:</strong> a known false-missing mechanism from the earlier center-distance approximation by using actual reconstructed polygon intersections.</p>
+          <p><strong>It does not solve:</strong> unknown fire location within a native footprint, physical sensor response, or the fact that one native observation may supply evidence to multiple grid cells.</p>
+          <div class="math-display">\[\frac{1000^2}{375^2}=\frac{64}{9}\approx7.11\]</div>
+          <p>A nominal MODIS footprint has the area of 7.11 fusion-cell areas. This is not a promise that exactly 7.11 discrete cells will intersect it.</p>
+        </div>
+      </div>
+
+      <h3>A geometrically consistent nine-cell example</h3>
+      <p>The following axis-aligned example places a 1,000 m square so that it crosses two grid lines in each direction and therefore intersects a 3 × 3 block. It is illustrative, not an actual Tagagawik or Tobatokh footprint.</p>
+      <div class="sequence" aria-label="Sequential nine-cell footprint propagation example">
+        <article class="sequence-step"><b>1 · Native footprint</b><div class="nine-grid"><i></i><i></i><i></i><i></i><i class="actual"></i><i></i><i></i><i></i><i></i></div><p class="small">One MODIS FIRE observation contains a small hypothetical fire.</p></article>
+        <article class="sequence-step"><b>2 · Overlay grid</b><div class="nine-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="small">The independent 375 m grid divides the region into regular cells.</p></article>
+        <article class="sequence-step"><b>3 · Map evidence</b><div class="nine-grid mapped"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="small">All nine positive intersections receive categorical FIRE evidence.</p></article>
+        <article class="sequence-step"><b>4 · Physical state</b><div class="nine-grid fire-one"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="small">The hypothetical fire itself occupies only part of one cell.</p></article>
+        <article class="sequence-step"><b>5 · Evaluation</b><div class="nine-grid compare"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="small">If all nine are classified FIRE: 1 TP and 8 FP in this toy example.</p></article>
+      </div>
+      <div class="callout red"><strong>Hypothetical result only:</strong> the 1 TP / 8 FP matrix explains a mechanism. It is not a restatement of the actual Landsat pixel-level case results.</div>
+
+      <div class="interactive" id="alignment-demo">
+        <span class="status">Interactive geometry demonstration</span>
+        <h3>Move a nominal MODIS footprint over a fixed 375 m grid</h3>
+        <p>Only axis-aligned rectangles are used here, so every displayed overlap is an exact rectangle intersection. The research implementation uses reconstructed scan-aware quadrilaterals and polygon clipping.</p>
+        <div class="controls">
+          <div class="control"><label for="offset-x"><span>Horizontal offset</span><span id="offset-x-value">20 m</span></label><input id="offset-x" type="range" min="0" max="374" value="20" step="1"></div>
+          <div class="control"><label for="offset-y"><span>Vertical offset</span><span id="offset-y-value">20 m</span></label><input id="offset-y" type="range" min="0" max="374" value="20" step="1"></div>
+        </div>
+        <div class="geometry-layout">
+          <svg id="geometry-svg" class="geometry-svg" role="img" aria-label="Interactive MODIS footprint and 375 metre grid overlap"></svg>
+          <div>
+            <div class="readouts">
+              <div class="readout"><small>MODIS area</small><strong>1,000,000 m²</strong></div>
+              <div class="readout"><small>Cell area</small><strong>140,625 m²</strong></div>
+              <div class="readout"><small>Area ratio</small><strong>7.1111</strong></div>
+              <div class="readout"><small>Intersected cells</small><strong id="cell-count">9</strong></div>
+              <div class="readout"><small>Overlap sum / footprint</small><strong id="overlap-sum">1.000000</strong></div>
+              <div class="readout"><small>Assignment rule</small><strong>area &gt; 10⁻⁶</strong></div>
+            </div>
+            <ul class="overlap-list" id="overlap-list" aria-label="Individual overlap fractions"></ul>
+          </div>
+        </div>
+        <p class="small muted">The fractions are geometric coverage measures—not probabilities of fire. A nominal 375 m VIIRS footprint can likewise overlap two or four regular 375 m cells when its native footprint is not aligned with the computational grid.</p>
+      </div>
+    </section>
+
+    <section class="section" id="existing-results">
+      <div class="section-label">Step 5 · Connection to completed experiments</div>
+      <h2>Why spatial support matters for the two evaluated cases</h2>
+      <p class="intro">The completed experiments contain real evidence about how the representation behaves. They do not isolate every possible cause of a false positive or disagreement.</p>
+      <div class="grid">
+        <div class="card span-7">
+          <h3>Tagagawik · strict T300</h3>
+          <div class="table-wrap">
+            <table style="width:100%;border-collapse:collapse">
+              <thead><tr><th style="text-align:left;padding:.55rem;border-bottom:1px solid #d5e0e4">Comparison</th><th>TP</th><th>FP</th><th>TN</th><th>FN</th></tr></thead>
+              <tbody><tr><td style="padding:.55rem">VIIRS</td><td>53</td><td>252</td><td>0</td><td>0</td></tr><tr><td style="padding:.55rem">MODIS</td><td>53</td><td>252</td><td>0</td><td>0</td></tr><tr><td style="padding:.55rem">M0–M8</td><td>53</td><td>252</td><td>0</td><td>0</td></tr></tbody>
+            </table>
+          </div>
+          <p>The current grid-aligned footprint-overlap evaluation contains 53 FIRE and 252 NONFIRE Landsat locations. Every sensor and fusion method reports FIRE at all 305 evaluable locations.</p>
+        </div>
+        <div class="card span-5">
+          <h3>Interpretation</h3>
+          <p>The false positives are already present in the individual-sensor comparisons, so they were not created exclusively by a fusion decision rule. Coarse support, unknown subpixel location, contextual detection behavior, and evidence propagation can all contribute.</p>
+          <p>The audit does <strong>not</strong> establish that every false positive is caused by footprint propagation.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card span-5">
+          <h3>Tobatokh · exploratory scan-local T1200</h3>
+          <p>VIIRS reports FIRE on the 13 Landsat FIRE locations, while MODIS reports valid NONFIRE. Methods that preserve VIIRS evidence match VIIRS; corroboration-oriented methods miss the fires.</p>
+          <p>The approximately 15-minute acquisition separation permits fire evolution, but the completed analysis does not prove that evolution caused the disagreement.</p>
+        </div>
+        <div class="card span-7">
+          <h3>Keep five mechanisms distinct</h3>
+          <ol>
+            <li>Native spatial-resolution mismatch.</li>
+            <li>Unknown fire location within a native footprint.</li>
+            <li>Additional evidence propagation through a fusion grid.</li>
+            <li>Fusion-rule choices when evidence agrees, disagrees, or is missing.</li>
+            <li>Temporal differences and possible scene evolution.</li>
+          </ol>
+        </div>
+      </div>
+      <p><a href="../#chapter-5">See the complete Tagagawik results</a> · <a href="../#chapter-6">See the complete Tobatokh results</a></p>
+    </section>
+
+    <section class="section" id="pseudoreplication">
+      <div class="section-label">Step 6 · Statistical dependence</div>
+      <h2>One native observation must not become nine independent measurements</h2>
+      <p class="intro">Mapped cell values may look like separate rows in a dataset, but they can be deterministic copies derived from one satellite measurement. Counting them as independent would repeat the same evidence and exaggerate statistical certainty. This is the plain-language problem behind <em>pseudoreplication</em>.</p>
+      <div class="branch-diagram" aria-label="One native MODIS observation branching to nine mapped values">
+        <div class="native-node">One native MODIS<br>FIRE observation</div><div class="branch-lines">→</div><div class="copy-stack"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+      </div>
+      <div class="grid">
+        <div class="card span-6">
+          <h3>Correct: count the native evidence once</h3>
+          <div class="math-display">\[\mathcal L_{\mathrm{correct}}(\theta)=p(Y_j^M\mid\theta)\]</div>
+          <p>The likelihood contains one contribution for the one native observation, while its geometry connects it to all relevant latent cells.</p>
+        </div>
+        <div class="card span-6">
+          <h3>Incorrect: pretend each mapped copy is independent</h3>
+          <div class="math-display">\[\mathcal L_{\mathrm{incorrect}}(\theta)=[p(Y_j^M\mid\theta)]^9\]</div>
+          <p>This simplified expression repeats identical evidence nine times. It is not the complete likelihood for the proposed spatial inverse problem.</p>
+        </div>
+      </div>
+      <figure>
+        <div class="figure-title">Hypothetical Beta–Bernoulli illustration of overconfidence</div>
+        <canvas id="posterior-chart" class="posterior-chart" aria-label="Posterior density after counting one fire observation once versus nine times"></canvas>
+        <figcaption>Assumption: <span class="math-inline">\(\theta\sim\mathrm{Beta}(1,1)\)</span>. One FIRE observation gives Beta(2,1), mean 0.667 and a 95% interval of approximately [0.158, 0.987]. Incorrectly duplicating the same observation nine times gives Beta(10,1), mean 0.909 and interval [0.691, 0.997]. The narrower curve is artificial confidence, not new information.</figcaption>
+      </figure>
+      <div class="callout purple"><strong>Separate dependence questions:</strong> mapped copies of one native observation are deterministically related. VIIRS and MODIS are distinct observations but may still be conditionally dependent because they observe related fire conditions and share environmental influences. The proposed model must address both issues.</div>
+      <p class="small muted">The current deterministic M0–M8 workflow does not fit a Bayesian posterior and is not being accused of this Bayesian error. Pseudoreplication is a safeguard for the proposed probabilistic analysis.</p>
+    </section>
+
+    <section class="section" id="bayesian-framework">
+      <div class="section-label">Step 7 · Latent field / Step 8 · Observation operators</div>
+      <h2>Infer an unknown fire field from native observations</h2>
+      <p class="intro">The proposed Bayesian approach treats physical fire state as unknown and the satellite detections as observations generated from that state. It seeks a distribution of plausible fire configurations—not a rule that every mapped FIRE value is confirmed fire.</p>
+      <div class="math-display">\[\mathbf F=(F_1,\ldots,F_n),\qquad F_i\in\{0,1\}\]</div>
+      <p>Here, <span class="math-inline">\(F_i=1\)</span> means fire is present somewhere within computational cell <span class="math-inline">\(i\)</span>; it does not mean the entire cell is burning.</p>
+      <div class="grid">
+        <div class="card span-4"><h3>Physical state</h3><p>The latent field <span class="math-inline">\(\mathbf F\)</span> is the unobserved quantity we want to infer.</p></div>
+        <div class="card span-4"><h3>Native observation</h3><p>Each VIIRS or MODIS measurement has its own time, geometry, quality, and sensor response.</p></div>
+        <div class="card span-4"><h3>Posterior map</h3><p>Bayesian inference returns probabilities and dependencies across plausible fire fields, conditional on assumptions and data.</p></div>
+      </div>
+
+      <h3>Why this is an inverse problem</h3>
+      <div class="inverse-row">
+        <div class="possible-fields" aria-label="Three possible fire fields">
+          <div class="possible"><div class="latent-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Possible field A</small></div>
+          <div class="possible"><div class="latent-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Possible field B</small></div>
+          <div class="possible"><div class="latent-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small>Possible field C</small></div>
+        </div>
+        <div class="arrow-symbol">→</div>
+        <div class="native-node">Same coarse MODIS<br>FIRE detection</div>
+      </div>
+      <p class="small muted">Conceptual illustration: multiple subpixel configurations can be compatible with one coarse categorical detection. A unique fine-scale solution generally cannot be recovered without more informative observations, assumptions, or both.</p>
+
+      <h3>Connect native geometry to the latent field</h3>
+      <div class="grid">
+        <div class="card span-6">
+          <div class="math-display">\[w_{ji}^{s}=\frac{|P_j^s\cap G_i|}{|P_j^s|}\]</div>
+          <p>The overlap matrix records what fraction of native footprint <span class="math-inline">\(j\)</span> covers computational cell <span class="math-inline">\(i\)</span>. For a complete nonoverlapping grid, the weights for one footprint sum to one.</p>
+          <div class="weights" aria-label="Example geometric overlap weights"><div class="weight"><small>Cell 1</small><b>0.12</b></div><div class="weight"><small>Cell 2</small><b>0.31</b></div><div class="weight"><small>Cell 3</small><b>0.40</b></div><div class="weight"><small>Cell 4</small><b>0.17</b></div></div>
+        </div>
+        <div class="card span-6">
+          <div class="math-display">\[H_j^s(\mathbf F)=\sum_i w_{ji}^sF_i\]</div>
+          <p>This tractable operator is a weighted occupancy proxy for a binary cell-level field. It is not automatically a physical burning fraction and is not a detection probability until a likelihood model connects it to sensor observations.</p>
+          <p>A more realistic model may also require subpixel burning fraction, fire temperature and intensity, sensor response, viewing geometry, and background conditions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="model-factors">
+      <div class="section-label">Step 9 · What belongs in the model?</div>
+      <h2>Six factors shape footprint-aware Bayesian fusion</h2>
+      <div class="factor-grid">
+        <article class="factor"><span class="number">1</span><h3>Spatial support</h3><p>Sensor-specific geometry connects each native measurement to the latent fire field. VIIRS and MODIS observe different supports.</p></article>
+        <article class="factor"><span class="number">2</span><h3>Temporal separation</h3><p>Observations at 5, 10, 15, or 20 minutes may refer to different latent states. A proposed transition model is <span class="math-inline">\(p(\mathbf F_{t+\Delta t}\mid\mathbf F_t)\)</span>.</p></article>
+        <article class="factor"><span class="number">3</span><h3>Sensor reliability</h3><p><span class="math-inline">\(\alpha_s=P(Y_s=1\mid Z_s=1)\)</span> is detection probability; <span class="math-inline">\(\beta_s=P(Y_s=1\mid Z_s=0)\)</span> is false-alarm probability at native support.</p></article>
+        <article class="factor"><span class="number">4</span><h3>Statistical dependence</h3><p>Do not assume independence by default: <span class="math-inline">\(p(Y_V,Y_M\mid\mathbf F)=p(Y_V\mid\mathbf F)p(Y_M\mid Y_V,\mathbf F)\)</span>.</p></article>
+        <article class="factor"><span class="number">5</span><h3>Prior information</h3><p><span class="math-inline">\(\pi_i=P(F_i=1)\)</span> represents uncertainty before assimilating observations. Start simply and test prior sensitivity.</p></article>
+        <article class="factor"><span class="number">6</span><h3>Agreement and disagreement</h3><p>The observed FIRE/NONFIRE combination enters through the likelihood. Arbitrary extra agreement weights are not required.</p></article>
+      </div>
+
+      <div class="grid">
+        <div class="card span-6">
+          <h3>Timing: proposed, not yet a fire-spread model</h3>
+          <div class="workflow" aria-label="Temporal matching thresholds">
+            <div class="workflow-step"><b>T300</b><small>≤5 minutes</small></div><div class="workflow-step"><b>T600</b><small>≤10 minutes</small></div><div class="workflow-step"><b>T900</b><small>≤15 minutes</small></div><div class="workflow-step"><b>T1200</b><small>≤20 minutes</small></div>
+          </div>
+          <p>A longer gap does not imply a fixed amount or direction of fire growth. Any transition model must be selected, calibrated, and tested rather than assumed.</p>
+        </div>
+        <div class="card span-6">
+          <h3>Reliability must be estimated on compatible support</h3>
+          <p>Independent Landsat evidence may help estimate detection and false-alarm probabilities, provided reference coverage, temporal matching, spatial support, and Landsat uncertainty are handled explicitly.</p>
+          <p>Missing or UNKNOWN reference evidence must not be recoded as NONFIRE.</p>
+        </div>
+      </div>
+
+      <h3>Four observation combinations</h3>
+      <div class="agreement-grid">
+        <div class="agreement"><div class="signal-pair"><span class="signal v">V FIRE</span><span class="signal m">M FIRE</span></div><span>Both sensors support FIRE; strength depends on reliability, support, timing, and dependence.</span></div>
+        <div class="agreement"><div class="signal-pair"><span class="signal v">V FIRE</span><span class="signal off">M NO</span></div><span>VIIRS supports FIRE and MODIS does not; the likelihood represents the disagreement.</span></div>
+        <div class="agreement"><div class="signal-pair"><span class="signal off">V NO</span><span class="signal m">M FIRE</span></div><span>MODIS supports FIRE and VIIRS does not; spatial and temporal support may differ.</span></div>
+        <div class="agreement"><div class="signal-pair"><span class="signal off">V NO</span><span class="signal off">M NO</span></div><span>Both report NONFIRE; posterior evidence still depends on missed-detection rates.</span></div>
+      </div>
+      <div class="callout blue"><strong>Relationship to M0–M8:</strong> the nine methods remain deterministic baselines that encode different evidence-combination rules. They are not automatically terms in the Bayesian likelihood. A future Bayesian implementation should be compared against them on the same reference support.</div>
+      <p class="small muted">In short, M0–M8 remain deterministic baselines; they are not a substitute for a fitted probability model.</p>
+    </section>
+
+    <section class="section" id="bayesian-calculator">
+      <div class="section-label">Step 10 · From one region to a spatial model</div>
+      <h2>Build the Bayesian formulation progressively</h2>
+      <p class="intro">Start with one common binary target region to understand prior, likelihood, and posterior. Then extend to heterogeneous footprints and a latent spatial field.</p>
+      <div class="math-display">\[P(F=1\mid V,M)=\frac{\pi P(V,M\mid F=1)}{\pi P(V,M\mid F=1)+(1-\pi)P(V,M\mid F=0)}\]</div>
+      <div class="grid">
+        <div class="card span-3"><h3>Prior</h3><p><span class="math-inline">\(\pi=P(F=1)\)</span> before seeing the current observations.</p></div>
+        <div class="card span-3"><h3>Evidence</h3><p><span class="math-inline">\(V,M\)</span> are the observed VIIRS and MODIS states.</p></div>
+        <div class="card span-3"><h3>Likelihood</h3><p><span class="math-inline">\(P(V,M\mid F)\)</span> describes sensor behavior, including dependence.</p></div>
+        <div class="card span-3"><h3>Posterior</h3><p>The updated probability of fire for the defined target region.</p></div>
+      </div>
+
+      <div class="calculator">
+        <span class="status">Hypothetical Bayesian calculator</span>
+        <h3>Explore how assumptions change the posterior</h3>
+        <p>All parameters below are illustrative. The dependence control uses a valid joint Bernoulli model: it interpolates between the Fréchet lower bound, independence, and the Fréchet upper bound separately under FIRE and NONFIRE.</p>
+        <div class="calculator-grid">
+          <div>
+            <div class="slider-grid">
+              <div class="calc-control"><label for="prior">Prior FIRE <span id="prior-value">0.10</span></label><input id="prior" type="range" min="0.01" max="0.99" value="0.10" step="0.01"></div>
+              <div class="calc-control"><label for="dependence">Dependence <span id="dependence-value">0.25</span></label><input id="dependence" type="range" min="-1" max="1" value="0.25" step="0.01"></div>
+              <div class="calc-control"><label for="alpha-v">VIIRS detection α<sub>V</sub> <span id="alpha-v-value">0.85</span></label><input id="alpha-v" type="range" min="0.01" max="0.99" value="0.85" step="0.01"></div>
+              <div class="calc-control"><label for="alpha-m">MODIS detection α<sub>M</sub> <span id="alpha-m-value">0.75</span></label><input id="alpha-m" type="range" min="0.01" max="0.99" value="0.75" step="0.01"></div>
+              <div class="calc-control"><label for="beta-v">VIIRS false alarm β<sub>V</sub> <span id="beta-v-value">0.05</span></label><input id="beta-v" type="range" min="0.01" max="0.99" value="0.05" step="0.01"></div>
+              <div class="calc-control"><label for="beta-m">MODIS false alarm β<sub>M</sub> <span id="beta-m-value">0.08</span></label><input id="beta-m" type="range" min="0.01" max="0.99" value="0.08" step="0.01"></div>
+            </div>
+            <div class="calc-control" style="margin-top:1rem"><label for="observed-pair">Observed evidence combination</label><select id="observed-pair"><option value="11">VIIRS FIRE · MODIS FIRE</option><option value="10">VIIRS FIRE · MODIS NONFIRE</option><option value="01">VIIRS NONFIRE · MODIS FIRE</option><option value="00">VIIRS NONFIRE · MODIS NONFIRE</option></select></div>
+          </div>
+          <div class="posterior-results" aria-live="polite">
+            <div class="posterior-result"><span>VIIRS-only posterior</span><strong id="viirs-posterior">—</strong><div class="prob-bar"><i id="viirs-posterior-bar"></i></div></div>
+            <div class="posterior-result"><span>MODIS-only posterior</span><strong id="modis-posterior">—</strong><div class="prob-bar"><i id="modis-posterior-bar"></i></div></div>
+            <div class="posterior-result"><span>Joint posterior</span><strong id="joint-posterior">—</strong><div class="prob-bar"><i id="joint-posterior-bar"></i></div></div>
+            <p id="joint-detail" class="small muted"></p>
+          </div>
+        </div>
+      </div>
+
+      <h3>Extend to heterogeneous footprints</h3>
+      <div class="math-display">\[p(\mathbf F,\boldsymbol\theta\mid Y_V,Y_M)\propto p(Y_V,Y_M\mid\mathbf F,\boldsymbol\theta)\,p(\mathbf F,\boldsymbol\theta)\]</div>
+      <p><span class="math-inline">\(\boldsymbol\theta\)</span> represents unknown observation-model parameters, such as sensor reliability or dependence quantities. A time-dependent extension would evaluate the latent field at each sensor’s acquisition time rather than pretending asynchronous observations are simultaneous.</p>
+      <div class="workflow" aria-label="Proposed Bayesian spatial workflow">
+        <div class="workflow-step"><b>Unknown latent fire field</b><small>Possible spatial and temporal fire states.</small></div>
+        <div class="workflow-step"><b>Native observation operators</b><small>Sensor-specific footprint geometry.</small></div>
+        <div class="workflow-step"><b>Likelihood and dependence</b><small>Detection, false alarm, missingness, timing.</small></div>
+        <div class="workflow-step"><b>Bayesian inference</b><small>Condition the model on native observations.</small></div>
+        <div class="workflow-step"><b>Posterior probability map</b><small>Probabilities with calibrated uncertainty.</small></div>
+      </div>
+      <div class="callout purple"><strong>Research status:</strong> this formulation is proposed. The interactive calculator is a fully specified toy model, not a fitted result from Tagagawik, Tobatokh, or the expanded dataset.</div>
+    </section>
+
+    <section class="section" id="posterior-output">
+      <div class="section-label">Step 11 · What an output could look like</div>
+      <h2>Probabilities should not pretend to reveal unsupported detail</h2>
+      <p class="intro">A future posterior map would summarize probabilities under a specified model. Its spatial detail must come from informative observations, a defensible prior, or both—not from drawing a finer grid around a coarse detection.</p>
+      <div class="output-panels" aria-label="Conceptual sensor and posterior map comparison">
+        <div class="output-panel"><b>Native MODIS FIRE support</b><div class="map-grid" data-pattern="modis"></div></div>
+        <div class="output-panel"><b>Native VIIRS evidence</b><div class="map-grid" data-pattern="viirs"></div></div>
+        <div class="output-panel"><b>Current mapped categories</b><div class="map-grid" data-pattern="mapped"></div></div>
+        <div class="output-panel"><b>Hypothetical posterior probability</b><div class="map-grid" data-pattern="posterior"></div></div>
+        <div class="output-panel"><b>Independent Landsat reference</b><div class="map-grid" data-pattern="reference"></div></div>
+      </div>
+      <p class="small muted"><strong>Conceptual illustration:</strong> colors in the posterior panel show relative probability levels only; they are not computed research results. The example deliberately remains diffuse around the better-supported region rather than inventing an exact flame boundary.</p>
+    </section>
+
+    <section class="section" id="evaluation">
+      <div class="section-label">Step 12 · Evaluate objectives / Step 13 · Information gain</div>
+      <h2>Compare individual Bayesian sensors before judging fusion</h2>
+      <p class="intro">Joint inference should be compared with both VIIRS-only and MODIS-only inference on identical target support. Independent Landsat information then evaluates detection and probability quality.</p>
+      <div class="scenario-row">
+        <div class="scenario"><div class="math-display">\[p(\mathbf F\mid Y_V)\]</div><strong>VIIRS-only Bayesian model</strong></div>
+        <div class="scenario"><div class="math-display">\[p(\mathbf F\mid Y_M)\]</div><strong>MODIS-only Bayesian model</strong></div>
+        <div class="scenario"><div class="math-display">\[p(\mathbf F\mid Y_V,Y_M)\]</div><strong>Joint Bayesian fusion</strong></div>
+      </div>
+      <div class="workflow" aria-label="Evaluation against independent reference">
+        <div class="workflow-step"><b>Fit / calibration events</b><small>Estimate model quantities without using evaluation outcomes.</small></div>
+        <div class="workflow-step"><b>Held-out events</b><small>Preserve event-level independence where data permit.</small></div>
+        <div class="workflow-step"><b>Landsat reference</b><small>FIRE, NONFIRE, UNKNOWN, and reference uncertainty.</small></div>
+        <div class="workflow-step"><b>Compare V, M, and V+M</b><small>Same support, time rules, and evaluation population.</small></div>
+      </div>
+      <div class="grid">
+        <div class="card span-6">
+          <h3>Objective 1 · Detection accuracy</h3>
+          <div class="metric-list"><div><b>Precision / recall / F1</b>Thresholded classification behavior.</div><div><b>FP / FN rates</b>False alarms and missed fires.</div><div><b>Spatial localization</b>Error at explicitly defined spatial support.</div><div><b>Coverage / abstention</b>How often a method produces evaluable evidence.</div></div>
+          <p>Native footprint-level detection and fine-resolution localization must be scored as different tasks.</p>
+        </div>
+        <div class="card span-6">
+          <h3>Objective 2 · Uncertainty quality</h3>
+          <div class="metric-list"><div><b>Posterior entropy</b>Remaining uncertainty under the model.</div><div><b>Conditional mutual information</b>Average additional information from a sensor.</div><div><b>Brier score</b>Squared error of probability forecasts.</div><div><b>Calibration</b>Whether stated probabilities match observed frequencies.</div></div>
+          <p>A sharper posterior is not automatically a better posterior. Confidence must remain calibrated.</p>
+        </div>
+      </div>
+
+      <h3>How much information does MODIS add beyond VIIRS?</h3>
+      <div class="math-display">\[I(\mathbf F;Y_M\mid Y_V)=H(\mathbf F\mid Y_V)-H(\mathbf F\mid Y_V,Y_M)\]</div>
+      <div class="entropy-visual" aria-label="Conceptual average uncertainty before and after satellite evidence">
+        <div class="uncertainty"><strong>Before observations</strong><div class="uncertainty-bar"><i style="--h:92%"></i></div><small>Prior uncertainty</small></div>
+        <div class="uncertainty"><strong>After VIIRS</strong><div class="uncertainty-bar"><i style="--h:63%"></i></div><small>Conditional uncertainty</small></div>
+        <div class="uncertainty"><strong>After VIIRS + MODIS</strong><div class="uncertainty-bar"><i style="--h:44%"></i></div><small>Joint conditional uncertainty</small></div>
+      </div>
+      <p class="small muted">Conceptual bars only. Under a specified joint model, conditional mutual information is nonnegative <em>on average</em>. One realized additional observation can increase posterior entropy, and positive information gain does not guarantee better thresholded classification. The reverse question—information supplied by VIIRS beyond MODIS—can also be evaluated.</p>
+      <div class="callout"><strong>Avoid reference leakage:</strong> estimate and calibrate on one set of events, evaluate on held-out events, preserve UNKNOWN labels, and account for clustered pixels and repeated native observations.</div>
+    </section>
+
+    <section class="section" id="summary">
+      <div class="section-label">Step 14 · Research framework</div>
+      <h2>Connect measurement geometry to scientific claims</h2>
+      <div class="summary-map">
+        <div><b>Resolution mismatch</b>Native supports differ by sensor.</div>
+        <div><b>Subpixel ambiguity</b>A coarse FIRE label does not locate fire exactly.</div>
+        <div><b>Grid propagation</b>One observation can inform multiple cells.</div>
+        <div><b>Dependence</b>Mapped copies and sensors are not automatically independent.</div>
+        <div><b>Footprint-aware model</b>Native geometry links observations to a latent field.</div>
+        <div><b>Independent reference</b>Landsat evaluates without becoming a fusion input.</div>
+        <div><b>Detection accuracy</b>Compare compatible support and held-out events.</div>
+        <div><b>Uncertainty quality</b>Evaluate calibration and information, not confidence alone.</div>
+      </div>
+      <div class="final-question">Can combining heterogeneous satellite observations improve active-fire detection and reduce uncertainty—and under what observation conditions is fusion beneficial?</div>
+      <p>The next scientific step is not to assume that the model works. It is to expand independently evaluated events, specify a tractable likelihood, examine identifiability and dependence, fit without leakage, and test whether VIIRS+MODIS improves either objective beyond the individual Bayesian and deterministic baselines.</p>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-label">Frequently asked questions</div>
+      <h2>Short answers to the key research questions</h2>
+      <div class="faq-controls"><button id="faq-expand" type="button">Expand all answers</button><button id="faq-collapse" type="button">Collapse all answers</button></div>
+
+      <details><summary>1. Does a MODIS FIRE pixel mean its entire 1 km footprint is burning?</summary><div class="details-body">No. It means the detector found active-fire evidence associated with that native observation. The burning area may occupy only a small part of the footprint. <a href="#native-meaning">See Step 1.</a></div></details>
+      <details><summary>2. Why is the MODIS-to-fusion-grid area ratio approximately 7.11?</summary><div class="details-body">The nominal areas are <span class="math-inline">\(1000^2\)</span> and <span class="math-inline">\(375^2\)</span> square metres, so their ratio is <span class="math-inline">\(64/9\approx7.11\)</span>.</div></details>
+      <details><summary>3. Why can one MODIS footprint overlap nine or more fusion cells?</summary><div class="details-body">Area ratio does not determine a discrete intersection count. Position, shape, orientation, and grid alignment determine how many boundaries are crossed. The axis-aligned interactive example produces 9, 12, or 16 positive intersections. <a href="#alignment-demo">Try the demonstration.</a></div></details>
+      <details><summary>4. Does VIIRS have the same spatial localization problem?</summary><div class="details-body">Yes. VIIRS is finer, but a 375 m native footprint still contains many 30 m Landsat areas and may be misaligned with the regular 375 m computational grid.</div></details>
+      <details><summary>5. Does the problem exist when comparing MODIS and Landsat without fusion?</summary><div class="details-body">Yes. One MODIS observation can overlap many Landsat pixels, so footprint-level detection and fine-scale localization remain different questions even without VIIRS.</div></details>
+      <details><summary>6. Does the problem exist when comparing VIIRS and Landsat without fusion?</summary><div class="details-body">Yes. The scale mismatch is smaller than MODIS–Landsat but still substantial: the nominal area ratio is 156.25.</div></details>
+      <details><summary>7. What is the difference between native-footprint detection and fine-resolution localization?</summary><div class="details-body">Footprint detection asks whether fire occurred somewhere within the observed support. Localization asks which finer locations contain fire. The latter requires more spatial information. <a href="#scale-mismatch">See the two evaluation lenses.</a></div></details>
+      <details><summary>8. Are the observed false positives necessarily caused by fusion?</summary><div class="details-body">No. Tagagawik false positives appear in both individual-sensor results as well as fusion. Multiple spatial, detector, temporal, and representation mechanisms may contribute.</div></details>
+      <details><summary>9. Does footprint-overlap mapping solve subpixel localization?</summary><div class="details-body">No. It correctly preserves geometric support and removes the known center-distance false-missing mechanism, but it does not reveal where fire lies inside the native footprint.</div></details>
+      <details><summary>10. Can an overlap fraction be interpreted directly as a fire probability?</summary><div class="details-body">No. It is a geometric fraction. A likelihood model is required before geometry, sensor measurements, and fire state become a probability statement.</div></details>
+      <details><summary>11. Why are multiple mapped copies of a native observation statistically dependent?</summary><div class="details-body">They are computed from the same original measurement. Their values share a common source and do not represent independent satellite acquisitions.</div></details>
+      <details><summary>12. What is pseudoreplication?</summary><div class="details-body">It is treating derived or repeated versions of one measurement as independent replicates. That can inflate evidence and make uncertainty look smaller than it is. <a href="#pseudoreplication">See the toy posterior.</a></div></details>
+      <details><summary>13. Can we use the existing mapped fusion dataset directly for Bayesian inference?</summary><div class="details-body">Not as independent cell observations. It can contribute if native source identities, geometries, repeated mappings, missingness, and clustering remain explicit in the likelihood.</div></details>
+      <details><summary>14. Why should we preserve native observation identities and geometries?</summary><div class="details-body">They show which mapped values came from the same measurement, define spatial support, prevent duplicate likelihood contributions, and enable sensor-specific observation operators.</div></details>
+      <details><summary>15. What is the difference between a latent fire state and an observed FIRE detection?</summary><div class="details-body">The latent state is the unknown physical condition of interest. A FIRE detection is noisy, support-dependent evidence produced by a sensor and algorithm.</div></details>
+      <details><summary>16. Which factors should enter the Bayesian model?</summary><div class="details-body">Native geometry, time, sensor reliability, dependence, missingness, observation quality, prior fire probability, event variability, and independent reference uncertainty are leading candidates. Identifiability must be assessed before all are estimated together.</div></details>
+      <details><summary>17. What role do M0–M8 play in the proposed Bayesian research?</summary><div class="details-body">They remain deterministic baselines. They help test whether a Bayesian method improves accuracy, coverage, probability quality, or interpretation on the same events.</div></details>
+      <details><summary>18. Does sensor agreement guarantee improved detection accuracy?</summary><div class="details-body">No. Both sensors can observe the same coarse thermal signal while the fine-resolution reference contains many NONFIRE locations.</div></details>
+      <details><summary>19. Does a more confident posterior guarantee a more accurate posterior?</summary><div class="details-body">No. A posterior can be confidently wrong if its likelihood, prior, dependence, or spatial support is misspecified. Calibration and proper scoring rules are essential.</div></details>
+      <details><summary>20. Does adding MODIS necessarily reduce uncertainty for every individual observation?</summary><div class="details-body">No. Conditional mutual information is nonnegative on average under a specified joint model, but a particular observation can increase posterior entropy.</div></details>
+      <details><summary>21. Can Bayesian inference recover the exact subpixel fire location?</summary><div class="details-body">Not generally from one coarse categorical observation. Fine detail requires informative data, defensible prior structure, or both, and posterior uncertainty should remain visible.</div></details>
+      <details><summary>22. Why is Landsat an independent reference rather than infallible ground truth?</summary><div class="details-body">Landsat is independently processed and much finer, but it has its own timing, QA, cloud, saturation, spectral-test, and coverage uncertainty. UNKNOWN labels preserve that limitation.</div></details>
+      <details><summary>23. What has been completed, and what remains proposed?</summary><div class="details-body">Completed: frozen sensor detectors, independent Landsat reference procedures, footprint-overlap mapping, M0–M8, two FIRE-positive case evaluations, and robustness analyses. Proposed: a fitted footprint-aware likelihood, dependence model, temporal transition model, posterior inference, calibration, and held-out information-gain evaluation.</div></details>
+    </section>
+
+    <section class="section" id="status">
+      <div class="section-label">Scientific status and provenance</div>
+      <h2>What is verified, illustrative, and unresolved?</h2>
+      <div class="grid">
+        <div class="card span-4"><h3>Verified implementation facts</h3><ul><li>375 m regular fusion grid.</li><li>Positive polygon intersection above 10⁻⁶ m².</li><li>Maximum categorical evidence aggregation with provenance.</li><li>Current Tagagawik and Tobatokh counts shown above.</li></ul></div>
+        <div class="card span-4"><h3>Illustrative demonstrations</h3><ul><li>Axis-aligned 1 km square alignment tool.</li><li>1 TP / 8 FP nine-cell example.</li><li>Beta–Bernoulli pseudoreplication curves.</li><li>Single-region Bayesian calculator and conceptual posterior map.</li></ul></div>
+        <div class="card span-4"><h3>Unresolved research questions</h3><ul><li>Likelihood and dependence specification.</li><li>Identifiable reliability and temporal parameters.</li><li>Spatial prior and model resolution.</li><li>Generalization across additional independent events.</li></ul></div>
+      </div>
+      <details><summary>Selected methodological references and project validation</summary><div class="details-body references">
+        <ul>
+          <li>Wolfe, Roy, and Vermote (1998), MODIS Level-2 grid footprint/intersection methodology, <a href="https://doi.org/10.1109/36.701082">DOI 10.1109/36.701082</a>.</li>
+          <li>Tan et al. (2006), implications of MODIS observation/grid mismatch, <a href="https://doi.org/10.1016/j.rse.2006.06.008">DOI 10.1016/j.rse.2006.06.008</a>.</li>
+          <li>Schroeder et al. (2014), VIIRS 375 m active-fire product context, <a href="https://doi.org/10.1016/j.rse.2013.12.008">DOI 10.1016/j.rse.2013.12.008</a>.</li>
+          <li><a href="../validation_report.md">Main dashboard scientific validation</a> and <a href="../robustness/reports/validation_report.md">footprint-overlap robustness validation</a>.</li>
+          <li><a href="reports/scientific-validation.md">Proposed methodology scientific validation</a>, <a href="reports/mathematical-validation.md">mathematical validation</a>, and <a href="reports/frozen-artifact-preservation.md">frozen-artifact preservation</a>.</li>
+        </ul>
+      </div></details>
+      <p><a class="button primary" href="../">Return to the Fire Detection Dashboard</a></p>
+    </section>
+  </main>
+
+  <footer><div class="footer-inner"><strong>NASA FIRE Project W1 · Proposed Methodology</strong><br>Completed deterministic findings are kept distinct from proposed Bayesian research. Landsat remains an independent reference, not a fusion input.</div></footer>
+
+  <script src="../assets/katex/katex.min.js"></script>
+  <script src="../assets/katex/contrib/auto-render.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: "\\[", right: "\\]", display: true},
+            {left: "\\(", right: "\\)", display: false}
+          ],
+          throwOnError: false
+        });
+      }
+    });
+  </script>
+</body>
+</html>
