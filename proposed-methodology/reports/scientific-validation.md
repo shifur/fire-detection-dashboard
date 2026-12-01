@@ -1,6 +1,6 @@
 # Proposed Methodology — scientific validation
 
-Validated UTC: `2026-12-01T13:51:23.724263+00:00`
+Validated UTC: `2026-12-01T14:29:35.701516+00:00`
 
 ## Status
 
@@ -35,7 +35,8 @@ The page separates completed deterministic evidence from proposed Bayesian resea
 3. The linear operator is labeled a weighted occupancy proxy, not physical burning fraction or detection probability.
 4. The calculator uses one dependence value to interpolate between valid Fréchet bounds under FIRE and NONFIRE.
 5. The pseudoreplication plot uses a hypothetical Beta(1,1) prior and repeated positive evidence.
-6. Conceptual posterior-map colors are not fitted probabilities.
+6. The shared nine-cell example uses F=(0,0,0,0,1,1,0,0,0) and a nominal axis-aligned MODIS footprint.
+7. Conceptual posterior-map colors are not fitted probabilities.
 
 ## Remaining scientific questions
 

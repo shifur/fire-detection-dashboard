@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-01T14:32:37.633Z",
+  "url": "http://127.0.0.1:8765/proposed-methodology/",
+  "status": "PASS",
+  "checks": {
+    "http200": true,
+    "title": true,
+    "heading": true,
+    "sectionStructure": true,
+    "faqRemoved": true,
+    "equationsRendered": true,
+    "accessibilityStructure": true,
+    "geometryDefault": true,
+    "geometryInteraction": true,
+    "bayesianInteraction": true,
+    "desktopNoOverflow": true,
+    "mobileNoOverflow": true,
+    "mobileEquations": true,
+    "mainDashboardRegression": true,
+    "robustnessRegression": true,
+    "noConsoleFailures": true
+  },
+  "initial": {
+    "title": "Proposed Methodology · Fire Detection Dashboard",
+    "h1": "From Satellite Fire Detections to Fire Probabilities",
+    "sections": 12,
+    "faqElements": 0,
+    "katex": 58,
+    "katexErrors": 0,
+    "intersectedCells": "9",
+    "jointPosterior": "82.7%",
+    "horizontalOverflow": false,
+    "missingSvgLabels": 0,
+    "duplicateIds": [],
+    "unlabelledControls": 0,
+    "language": "en"
+  },
+  "shiftedCells": "12",
+  "beforePosterior": "82.7%",
+  "afterPosterior": "37.3%",
+  "mobileState": {
+    "horizontalOverflow": false,
+    "width": 390,
+    "documentWidth": 390,
+    "equations": 58,
+    "intersectedCells": "9",
+    "navScrollable": true
+  },
+  "mainState": {
+    "title": "Fire Detection Dashboard",
+    "chapters": 7,
+    "methodButtons": 9,
+    "activeMethod": "M8",
+    "equations": 25,
+    "equationErrors": 0,
+    "methodologyLink": "Proposed Methodology",
+    "horizontalOverflow": false
+  },
+  "robustnessStatus": 200,
+  "failures": []
+}

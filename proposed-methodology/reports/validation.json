@@ -1,5 +1,5 @@
 {
-  "validated_utc": "2026-12-01T13:51:23.759402+00:00",
+  "validated_utc": "2026-12-01T14:29:35.729397+00:00",
   "status": "PASS",
   "checks": [
     {
@@ -13,19 +13,24 @@
       "detail": ""
     },
     {
+      "name": "positive_opening",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "name": "two_objectives",
       "status": "PASS",
       "detail": ""
     },
     {
-      "name": "fourteen_steps_present",
+      "name": "visual_story_sections",
       "status": "PASS",
-      "detail": ""
+      "detail": 12
     },
     {
-      "name": "faq_23_questions",
+      "name": "faq_removed",
       "status": "PASS",
-      "detail": 23
+      "detail": ""
     },
     {
       "name": "main_navigation_link",
@@ -35,7 +40,7 @@
     {
       "name": "return_main_links",
       "status": "PASS",
-      "detail": 3
+      "detail": 2
     },
     {
       "name": "local_katex",
@@ -113,6 +118,26 @@
       "detail": ""
     },
     {
+      "name": "conversational_headings",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "shared_nine_cell_field",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "calligraphic_operator",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "faq_specific_css_removed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
       "name": "no_internal_paths_or_secrets",
       "status": "PASS",
       "detail": ""
@@ -126,6 +151,14 @@
       "name": "area_ratios",
       "status": "PASS",
       "detail": ""
+    },
+    {
+      "name": "nine_cell_weights",
+      "status": "PASS",
+      "detail": {
+        "sum": 1.0,
+        "operator": 0.234375
+      }
     },
     {
       "name": "geometry_exhaustive",
@@ -170,15 +203,17 @@
     }
   ],
   "artifacts": {
-    "index_sha256": "e55b669cc489a5c425ee20a7866c3158fe7d1ab6134b35e7e14d049896b5bcda",
-    "styles_sha256": "527b33d388623507147c263a5ce2c85a92849f84bcac480569406e338df5a67b",
-    "script_sha256": "d0e7cd6d4ebe1344111ceaa6d501d8a2cbfa246f1940a851ed6f0ff30297b2a4",
+    "index_sha256": "808870439264caacb3b3fcacf6a577211995d3375625847555597f1061e6aa9f",
+    "styles_sha256": "c9ffcd9a897f1dbd2f402fed9882e35e604592514ea78bd01c207554e4e09520",
+    "script_sha256": "ac7ca86bef9c48b82484c624975bf634cc2afc01e6d0f1c483d71e5e559717ea",
     "main_dashboard_sha256": "3c930647621625dbada14bfc90760b54a939f57614ab2cf4f1324f6d85ac23e2"
   },
   "mathematical_details": {
     "modis_landsat": 1111.111111111111,
     "viirs_landsat": 156.25,
     "modis_grid": 7.111111111111111,
+    "nine_weight_sum": 1.0,
+    "operator_value": 0.234375,
     "geometry_positions": 140625,
     "geometry_counts": [
       9,

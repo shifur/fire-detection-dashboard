@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-01T13:53:36.584217+00:00",
+  "created_utc": "2026-12-01T14:33:08.268154+00:00",
   "website_title": "Fire Detection Dashboard",
   "publication_authorized": true,
   "public_url_verified": true,
@@ -9,7 +9,7 @@
     "proposed_url": "https://shifur.github.io/fire-detection-dashboard/",
     "proposed_url_check": "HTTP 200 and externally verified",
     "title_exact": true,
-    "files_audited": 148,
+    "files_audited": 151,
     "sensitive_findings": [],
     "missing_local_links": [],
     "excluded_by_design": [
@@ -423,58 +423,68 @@
     },
     {
       "path": "proposed-methodology/app.js",
-      "bytes": 9959,
-      "sha256": "d0e7cd6d4ebe1344111ceaa6d501d8a2cbfa246f1940a851ed6f0ff30297b2a4"
+      "bytes": 9669,
+      "sha256": "ac7ca86bef9c48b82484c624975bf634cc2afc01e6d0f1c483d71e5e559717ea"
     },
     {
       "path": "proposed-methodology/index.html",
-      "bytes": 58510,
-      "sha256": "e55b669cc489a5c425ee20a7866c3158fe7d1ab6134b35e7e14d049896b5bcda"
+      "bytes": 43137,
+      "sha256": "808870439264caacb3b3fcacf6a577211995d3375625847555597f1061e6aa9f"
+    },
+    {
+      "path": "proposed-methodology/reports/browser-validation.json",
+      "bytes": 1597,
+      "sha256": "b69c2ec9a63907d699adeac6605ea1ae314fd4e59cc5811cfb2620cfb4e1f2fd"
     },
     {
       "path": "proposed-methodology/reports/frozen-artifact-preservation.md",
       "bytes": 438,
-      "sha256": "00f6363624becf26f5d40a573428ab1aaf64dd92312e95cdbb35f2867143b3c0"
+      "sha256": "b9d8d14187750021285f1f9bc8b92c907832d0331a080e25635544f637a69e45"
     },
     {
       "path": "proposed-methodology/reports/mathematical-validation.md",
-      "bytes": 1487,
-      "sha256": "5bb8c038d9d7961b86f90219f7e6fd10493e55b82854090bfe9d0a023f537eee"
+      "bytes": 1877,
+      "sha256": "1227645ee9bc46222402fc30635ed486a03736fc4b19389503877890ade8b3ec"
     },
     {
       "path": "proposed-methodology/reports/scientific-validation.md",
-      "bytes": 2974,
-      "sha256": "ed725f21ba9ec9183b433639be0e4ff03b09aa7448905b6d62bbc467b6104ecc"
+      "bytes": 3077,
+      "sha256": "8b23dcacc5dab01d0011c7ab9440daa6091255c2e1324076783d3c734be60704"
     },
     {
       "path": "proposed-methodology/reports/validation.json",
-      "bytes": 4021,
-      "sha256": "da91b90d5d3481397878c8be50c24c0e03e804e7ce4503b8a7030fb369069e2f"
+      "bytes": 4698,
+      "sha256": "f3586ad3a32f94e7368486799ddf085d8330d961e20f811663a60c007682981a"
     },
     {
       "path": "proposed-methodology/screenshots/bayesian-calculator.png",
-      "bytes": 235466,
-      "sha256": "bce640127dd249da7d8230c04c098c178aefa41d2ace8f84f029010151c58913"
+      "bytes": 195102,
+      "sha256": "a8f90187f32bf4666718ce76d99d3dd88e98386f7096845cb91ea81e6d7a37d8"
     },
     {
       "path": "proposed-methodology/screenshots/footprint-alignment-interaction.png",
-      "bytes": 512827,
-      "sha256": "7ee1568798d7cfaa95f9bf23ba48d66cbec9fc61bd9347dab7701e861909875b"
+      "bytes": 457072,
+      "sha256": "92f808da58814b742e5e09c32493efba583a076ccd801a7db8b0ad7768cb3fd8"
+    },
+    {
+      "path": "proposed-methodology/screenshots/nine-cell-bayesian-story.png",
+      "bytes": 369024,
+      "sha256": "e6859f18db80e97e7d00128092f88d3ad8e6d19507f22f0e0e70fcaf194c7330"
     },
     {
       "path": "proposed-methodology/screenshots/proposed-methodology-desktop-full.png",
-      "bytes": 3828111,
-      "sha256": "2aee3c0834c9c5603380bc121e7765de727ece1314022136e9033b1b608cbcb3"
+      "bytes": 3020625,
+      "sha256": "70263853e8c100a8476ee5d92e8380d92a760364d6cdeefe10c368a692748680"
     },
     {
       "path": "proposed-methodology/screenshots/proposed-methodology-mobile-full.png",
-      "bytes": 3184573,
-      "sha256": "d93619e35c9799c74458a910f1b4a3bad5c529d1b2a5da280c9eaa274c498db2"
+      "bytes": 2695054,
+      "sha256": "14f657b370588f8ee75e20e2a40152dbcf208adad4f703a4e07f1dabeaaac3d5"
     },
     {
       "path": "proposed-methodology/styles.css",
-      "bytes": 19304,
-      "sha256": "527b33d388623507147c263a5ce2c85a92849f84bcac480569406e338df5a67b"
+      "bytes": 28091,
+      "sha256": "c9ffcd9a897f1dbd2f402fed9882e35e604592514ea78bd01c207554e4e09520"
     },
     {
       "path": "publication_browser_validation.json",

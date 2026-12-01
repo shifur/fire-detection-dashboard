@@ -1,6 +1,6 @@
 # Proposed Methodology — mathematical validation
 
-Validated UTC: `2026-12-01T13:51:23.724263+00:00`
+Validated UTC: `2026-12-01T14:29:35.701516+00:00`
 
 ## Exact ratios
 
@@ -9,6 +9,14 @@ Validated UTC: `2026-12-01T13:51:23.724263+00:00`
 - MODIS/fusion-cell nominal area: `1000² / 375² = 7.111111111111`.
 
 These are area ratios, not counts of discrete intersections.
+
+## Shared nine-cell example
+
+- Exact overlap weights: `[0.140625, 0.140625, 0.09375, 0.140625, 0.140625, 0.09375, 0.09375, 0.09375, 0.0625]`.
+- Weight sum: `1.000000000000`.
+- Latent field: `F=(0,0,0,0,1,1,0,0,0)`.
+- Observation operator: `0.140625 + 0.09375 = 0.234375000000`.
+- The result is 23.4375% weighted fire-cell occupancy, not physical burning fraction or detection probability.
 
 ## Geometry interaction
 

@@ -202,10 +202,6 @@
     }).join("");
   });
 
-  // FAQ controls are enhancements; answers remain accessible without JS.
-  $("#faq-expand")?.addEventListener("click", () => $$("#faq details").forEach(d => { d.open = true; }));
-  $("#faq-collapse")?.addEventListener("click", () => $$("#faq details").forEach(d => { d.open = false; }));
-
   // Expose a read-only validation hook used by the local scientific checks.
   window.NASAFireMethodology = Object.freeze({rectOverlap, jointTable, posterior});
 })();
